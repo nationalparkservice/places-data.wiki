@@ -53,6 +53,10 @@ nps:verified | data verified by park data steward
 
 Tags are separated into [basic](https://gist.github.com/cwlawlis802/91162fab23848a918d50#basic) (common tags feasible for tracing from imagery) and [detailed](https://gist.github.com/cwlawlis802/91162fab23848a918d50#detailed) (detailed tags more likely to be added by the Park data steward provided local context).
 
+The default road tag is `highway=unclassified` given no context is available (`highway=residential` for roads accessing or around residential areas).
+
+The default trail tag is `highway=path`.
+
 ####Basic
 
 Tag | Description | OSM Wiki
