@@ -94,15 +94,17 @@ goods=yes/no | light commercial vehicle (max allowed mass up to 3.5 tonnes) is/i
 
 ###3. Buildings
 
+The default building tag is `building=yes`. Further detail can be provided via the `amenity=` tag or a more specific `building=` tag (e.g. `building=stable`).
+
 Tag | Description | OSM Wiki
 --- | ----------- | --------
+name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
 building=yes | classify feature as building | [link](http://wiki.openstreetmap.org/wiki/Key:building)
 building= | classify building type | [link](http://wiki.openstreetmap.org/wiki/Key:building)
 amenity= | classify the amenities of the building | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
 historic=building | classify a historic building | [link](http://wiki.openstreetmap.org/wiki/Key:historic)
 building:levels= | the number of above-ground levels of a building | [link](http://wiki.openstreetmap.org/wiki/Key:building:levels)
-name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
 
 ###4. Points of interest
 
@@ -132,6 +134,6 @@ Parking lots are tagged as nodes (points) in GRSM, not polygons. According to th
 
 Tag | Description | OSM Wiki
 --- | ----------- | --------
-amenity=parking | parking lot | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking)
 name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
+amenity=parking | parking lot | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking)
