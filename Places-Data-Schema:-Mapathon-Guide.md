@@ -71,6 +71,9 @@ highway=residential | for access to or around residential areas | [link](http://
 highway=primary | a major highway linking large towns, normally with at least two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
 highway=secondary | a highway not part of a major route but forming a link in the national route network, normally with two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dsecondary)
 highway=tertiary | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
+foot=yes/no | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes/no | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes/no | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
 
 ####Detailed
 
@@ -81,9 +84,6 @@ highway=service | for access to another feature e.g. building, campsite, parking
 highway=milestone | one of a series of numbered markers placed along a road or boundary at intervals (also known as mile markers) | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dmilestone)
 oneway=yes/no | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 ref= | road reference number or code | [link](http://wiki.openstreetmap.org/wiki/Key:ref)
-foot=yes/no | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-horse=yes/no | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-bicycle=yes/no | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
 bicycle:conditional=yes @ () | access restrictions for bicycles dependent on a condition; "@" indicates the condition (date/time access conditions) | [link](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) | [date/time link](http://wiki.openstreetmap.org/wiki/Key:opening_hours/specification)
 lcn=yes/proposed | local cycle network | [link](http://wiki.openstreetmap.org/wiki/Key:lcn_ref)
 motor_vehicle=yes/no | access restrictions for motor vehicles | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
