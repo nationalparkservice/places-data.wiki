@@ -1,6 +1,6 @@
 #Places Data Schema: Mapathon Guide
 
-This guide is intended to serve as learning resource and map standard for the National Park Service Mapathon April 21-24, 2015. This is a *living document*, intended to lay the groundwork for discussion and collaboration on the formulation of a gold standard map data schema across all of NPS.
+This guide is intended to serve as a learning resource and map standard for the National Park Service Mapathon April 21-24, 2015. This is a *living document*, intended to lay the groundwork for discussion and collaboration on the formulation of a gold standard map data schema across all of NPS.
 
 The schema laid out here was designed from the [Great Smoky Mountains National Park](http://insidemaps.nps.gov/places/edit/#map=10.32/-83.5282/35.6341) (GRSM) data on Places, given Tom's [work to date](http://www.nps.gov/npmap/blog/openstreetmap-in-the-great-smoky-mountains.html). It focuses on our **5 priority data themes:**
 
