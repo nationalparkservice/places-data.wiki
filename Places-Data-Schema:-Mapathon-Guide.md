@@ -62,7 +62,7 @@ The default trail tag is `highway=path`.
 Tag | Description | OSM Wiki
 --- | ----------- | --------
 name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-official_name= | created during OSM import; "official name" according to NPS (issues with this vs. name on OSM?) | n/a
+official_name= | "official name" according to NPS (discrepancies with this vs. name on OSM) | n/a
 source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
 highway= | identifying any kind of road, street, or path | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
 highway=unclassified | generally usable by motor vehicles, lower in hierarchy than tertiary roads but not residential streets or agricultural tracks | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dunclassified)
