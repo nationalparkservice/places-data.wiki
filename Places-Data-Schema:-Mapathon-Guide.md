@@ -108,6 +108,8 @@ building:levels= | the number of above-ground levels of a building | [link](http
 
 ###4. Points of interest
 
+OpenStreetMap's point of interest wiki can be found [here](http://wiki.openstreetmap.org/wiki/Points_of_interest) as a general reference.
+
 Tag | Description | OSM Wiki
 --- | ----------- | --------
 name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
