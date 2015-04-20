@@ -124,7 +124,7 @@ amenity=toilets | restroom | [link](http://wiki.openstreetmap.org/wiki/Key:ameni
 
 ###5. Parking lots
 
-Parking lots are tagged as nodes (points) in GRSM, not polygons. According to the OSM wiki the best practice is to use a node for smaller lots and area (polygon) for larger lots, but not both. **NPMap recommends** adding both, a node in the middle of the lot along with tracing the lot extent as a polygon. 
+Parking lots are tagged as nodes (points) in GRSM, not polygons. According to the OSM wiki the best practice is to use a node for smaller lots and area (polygon) for larger lots, but not both. **NPMap recommends** adding both, a node in the middle of the lot along with the lot extent as a polygon for enhanced design customization. 
 
 Tag | Description | OSM Wiki
 --- | ----------- | --------
