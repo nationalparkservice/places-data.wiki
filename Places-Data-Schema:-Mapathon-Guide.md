@@ -189,7 +189,7 @@ building=yes | - | - | classify feature as building | [link](http://wiki.openstr
 
 ###4. Points of interest
 
-No GIS Standard available at this time. Define `POITYPE` (`amenity=`) from [NPMaki set](https://github.com/nationalparkservice/npmaki/blob/gh-pages/www/npmaki.json).
+No GIS Standard available at this time. Define `POITYPE` (`amenity=`) from [NPMaki set](https://github.com/nationalparkservice/npmaki/blob/gh-pages/www/npmaki.json) cross referenced with [OSM/GNIS](http://wiki.openstreetmap.org/wiki/USGS_GNIS).
 
 OpenStreetMap's points of interest wiki can be found [here](http://wiki.openstreetmap.org/wiki/Points_of_interest) as a general reference.
 
@@ -198,8 +198,9 @@ Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 amenity= | POITYPE= | - | classify the amenities of a point of interest/community facility | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
 
-highway=milestone | one of a series of numbered markers placed along a road or boundary at intervals (also known as mile markers) | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dmilestone)
 
+
+highway=milestone | one of a series of numbered markers placed along a road or boundary at intervals (also known as mile markers) | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dmilestone)
 amenity=animal_shelter | animal shelter | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Danimal_shelter)
 amenity=clinic | clinic | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dclinic)
 amenity=community_centre | community center | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dcommunity_centre)
