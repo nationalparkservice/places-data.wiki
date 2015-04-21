@@ -194,7 +194,7 @@ No GIS Standard available at this time. Define `POITYPE` (`amenity=`) from [NPMa
 OpenStreetMap's points of interest wiki can be found [here](http://wiki.openstreetmap.org/wiki/Points_of_interest) as a general reference.
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
---- | ----------- | --------
+---------- | ------- | ------- | ----------- | --------
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 amenity= | POITYPE= | - | classify the amenities of a point of interest/community facility | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
 
