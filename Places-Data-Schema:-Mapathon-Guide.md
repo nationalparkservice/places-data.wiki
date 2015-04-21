@@ -78,6 +78,7 @@ oneway=yes | ONEWAY=Against Digitized | - | oneway access restriction on highway
 oneway=no | ONEWAY=NULL | - | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 nps:fmss_location_id | LOCATIONID= | n/a | - | - 
 nps:fmss_asset_id | ASSETID= | n/a | - | - 
+lanes= | LANES= | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:lanes)
 
 
 ####Not part of NPS GIS Standards
