@@ -57,30 +57,38 @@ The default road tag is `highway=unclassified` given no context is available (`h
 
 The default trail tag is `highway=path`.
 
-####Basic
+###Roads
 
-Tag | Description | OSM Wiki
---- | ----------- | --------
-name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-official_name= | "official name" according to NPS (discrepancies with this vs. name on OSM) | n/a
-source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
-highway= | identifying any kind of road, street, or path | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
-highway=unclassified | generally usable by motor vehicles, lower in hierarchy than tertiary roads but not residential streets or agricultural tracks; the default for roads lacking further context | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dunclassified)
+Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
+---------- | ------- | --------| ------------| --------
+name= | RDNAME= | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+source= | MAPSOURCE | - | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
+highway= | RDCLASS | - | identifying any kind of road, street, or path | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
+highway=unclassified | RDCLASS=Unknown | - | generally usable by motor vehicles, lower in hierarchy than tertiary roads but not residential streets or agricultural tracks; the default for roads lacking further context | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dunclassified)
+highway=residential | RDCLASS=Local | - | for access to or around residential areas | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dresidential)
+highway=primary | RDCLASS=Primary | - |a major highway linking large towns, normally with at least two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
+highway=secondary | RDCLASS=Secondary | - | a highway not part of a major route but forming a link in the national route network, normally with two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dsecondary)
+highway=tertiary | RDCLASS=Tertiary | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
+highway=service | RDCLASS=Service | - | for access to another feature e.g. building, campsite, parking, etc | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dservice)
+highway=track | RDCLASS=4WD | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrack)
+access=private | RDCLASS=Private | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dprivate)
+
+
+foot=yes/no | n/a | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes/no | n/a | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes/no | n/a | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+
+###Trails
+
+Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
+---------- | ------- | --------| ------------| --------
 highway=path | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
-highway=residential | for access to or around residential areas | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dresidential)
-highway=primary | a major highway linking large towns, normally with at least two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
-highway=secondary | a highway not part of a major route but forming a link in the national route network, normally with two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dsecondary)
-highway=tertiary | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
-foot=yes/no | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-horse=yes/no | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-bicycle=yes/no | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
-
 ####Detailed
 
 Tag | Description | OSM Wiki
 --- | ----------- | --------
 highway=bridleway | for use primarily by horse riders and pedestrians | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbridleway)
-highway=service | for access to another feature e.g. building, campsite, parking, etc | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dservice)
+
 highway=milestone | one of a series of numbered markers placed along a road or boundary at intervals (also known as mile markers) | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dmilestone)
 oneway=yes/no | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 ref= | road reference number or code | [link](http://wiki.openstreetmap.org/wiki/Key:ref)
