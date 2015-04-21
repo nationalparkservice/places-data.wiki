@@ -95,7 +95,7 @@ nps:unit_code | UNITCODE= | - | - | -
 ####Not part of NPS GIS Standards
 
 Places Tag | OSM Tag | Description | OSM Wiki
----------- | ------- | --------| --|
+---------- | ------- | ------------| --------
 foot=yes/no | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
 horse=yes/no | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
 bicycle=yes/no | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
