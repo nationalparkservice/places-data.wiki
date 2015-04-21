@@ -36,7 +36,7 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 
 ##Map Standards
 
-###NPS Internal Tags "nps:"
+###NPS Internal Tags
 
 Feel free to disregard. Listed here simply for reference so as to avoid confusion when editing.
 
@@ -52,6 +52,15 @@ nps:source_system | - | name of original data source
 source = | MAPSOURCE | original data source
 look up | CREATEDATE | -
 look up | EDITDATE | -
+look up | CREATEUSER | -
+look up | EDITUSER | -
+- | MAPMETHOD | -
+- | SOURCESCALE | -
+- | SOURCEDATE | -
+- | XYERROR | -
+hard code to Unrestricted | RESTRICTION | -
+note | NOTES | -
+
 
 ###1. Roads & 2. Trails
 
