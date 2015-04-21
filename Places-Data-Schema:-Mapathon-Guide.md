@@ -63,7 +63,7 @@ note | NOTES | -
 
 ###1. Roads
 
-**UPDATE DESCRIPTION **
+**UPDATE DESCRIPTION**
 
 Tags are separated into [basic](https://gist.github.com/cwlawlis802/91162fab23848a918d50#basic) (common tags feasible for tracing from imagery) and [detailed](https://gist.github.com/cwlawlis802/91162fab23848a918d50#detailed) (detailed tags more likely to be added by the Park data steward provided local context).
 
