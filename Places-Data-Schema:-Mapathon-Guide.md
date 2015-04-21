@@ -145,8 +145,12 @@ bicycle=yes | TRLUSES=Bicycle | - | access restrictions for bicycles | [link](ht
 motorcycle=yes | TRLUSES=Motorcycle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
 atv=yes | TRLUSES=All-Terrain Vehicle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
 motor_vehicle=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
-
+piste:type=nordic | TRLUSES=Cross-Country Ski | - | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
+piste:type=sleigh | TRLUSES=Dog Sled | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+piste:type=hike | TRLUSES=Snowshoe | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 snowmobile=yes | TRLUSES=Snowmobile | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+motorboat=yes | TRLUSES=Motorized Watercraft | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorboat)
+canoe=yes | TRLUSES=Non-Motorized Watercraft | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 
 ####Not part of OSM/Places Standards
 
