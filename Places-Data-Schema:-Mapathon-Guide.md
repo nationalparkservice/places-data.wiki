@@ -79,6 +79,16 @@ oneway=no | ONEWAY=NULL | - | oneway access restriction on highways or other lin
 nps:fmss_location_id | LOCATIONID= | n/a | - | - 
 nps:fmss_asset_id | ASSETID= | n/a | - | - 
 lanes= | LANES= | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:lanes)
+surface=asphalt | RDSURFACE=Asphalt | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=concrete | RDSURFACE=Concrete | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=paving_stones | RDSURFACE=Brick/Pavers | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=cobblestone | RDSURFACE=Cobblestone | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=gravel | RDSURFACE=Gravel | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=sand | RDSURFACE=Sand | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=ground | RDSURFACE=Native or Dirt | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=unpaved | RDSURFACE=Unpaved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+surface=paved | RDSURFACE=Paved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
+n/a | RDSURFACE=Unknown | n/a | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 
 
 ####Not part of NPS GIS Standards
@@ -93,13 +103,13 @@ bicycle=yes/no | n/a | - | access restrictions for bicycles | [link](http://wiki
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
-highway=path | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+highway=path | - | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+
 ####Detailed
 
 Tag | Description | OSM Wiki
 --- | ----------- | --------
 highway=bridleway | for use primarily by horse riders and pedestrians | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbridleway)
-
 ref= | road reference number or code | [link](http://wiki.openstreetmap.org/wiki/Key:ref)
 bicycle:conditional=yes @ () | access restrictions for bicycles dependent on a condition; "@" indicates the condition (date/time access conditions) | [link](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) | [date/time link](http://wiki.openstreetmap.org/wiki/Key:opening_hours/specification)
 lcn=yes/proposed | local cycle network | [link](http://wiki.openstreetmap.org/wiki/Key:lcn_ref)
