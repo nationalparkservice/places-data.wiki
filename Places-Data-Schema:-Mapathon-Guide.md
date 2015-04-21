@@ -63,12 +63,6 @@ note= | NOTES | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 
 ###1. Roads
 
-**UPDATE DESCRIPTION**
-
-Tags are separated into [basic](https://gist.github.com/cwlawlis802/91162fab23848a918d50#basic) (common tags feasible for tracing from imagery) and [detailed](https://gist.github.com/cwlawlis802/91162fab23848a918d50#detailed) (detailed tags more likely to be added by the Park data steward provided local context).
-
-The default road tag is `highway=unclassified` given no context is available (`highway=residential` for roads accessing or around residential areas).
-
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
