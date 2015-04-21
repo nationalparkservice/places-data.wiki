@@ -59,7 +59,7 @@ look up | EDITUSER | -
 - | SOURCEDATE | -
 - | XYERROR | -
 hard code to Unrestricted | RESTRICTION | -
-note | NOTES | -
+note= | NOTES | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 
 ###1. Roads
 
