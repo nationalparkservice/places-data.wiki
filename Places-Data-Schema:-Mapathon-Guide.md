@@ -159,27 +159,19 @@ GIS Tag |
 ALTNAMES= | 
 TRLTYPE= | 
 
-####Detailed
-
-Tag | Description | OSM Wiki
---- | ----------- | --------
-highway=bridleway | for use primarily by horse riders and pedestrians | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbridleway)
-
-motor_vehicle=yes/no | access restrictions for motor vehicles | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
-
 ###3. Buildings
 
 The default building tag is `building=yes`. Further detail can be provided via the `amenity=` tag or a more specific `building=` tag (e.g. `building=stable`).
 
-Tag | Description | OSM Wiki
---- | ----------- | --------
-name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-source= | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
-building=yes | classify feature as building | [link](http://wiki.openstreetmap.org/wiki/Key:building)
-building= | classify building type | [link](http://wiki.openstreetmap.org/wiki/Key:building)
-amenity= | classify the amenities of the building | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
-historic=building | classify a historic building | [link](http://wiki.openstreetmap.org/wiki/Key:historic)
-building:levels= | the number of above-ground levels of a building | [link](http://wiki.openstreetmap.org/wiki/Key:building:levels)
+Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
+---------- | ------- | --------| ------------| --------
+name= |  |  | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+source= |  |  | original data source | [link](http://wiki.openstreetmap.org/wiki/Key:source)
+building=yes |  |  | classify feature as building | [link](http://wiki.openstreetmap.org/wiki/Key:building)
+building= |  |  | classify building type | [link](http://wiki.openstreetmap.org/wiki/Key:building)
+amenity= |  |  | classify the amenities of the building | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
+historic=building |  |  | classify a historic building | [link](http://wiki.openstreetmap.org/wiki/Key:historic)
+building:levels= |  |  | the number of above-ground levels of a building | [link](http://wiki.openstreetmap.org/wiki/Key:building:levels)
 
 ###4. Points of interest
 
