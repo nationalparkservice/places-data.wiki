@@ -4,11 +4,11 @@ This guide is intended to serve as a learning resource and map standard for the 
 
 The schema laid out here was designed from the [Great Smoky Mountains National Park](http://insidemaps.nps.gov/places/edit/#map=10.32/-83.5282/35.6341) (GRSM) data on Places, given Tom's [work to date](http://www.nps.gov/npmap/blog/openstreetmap-in-the-great-smoky-mountains.html). It focuses on our **5 priority data themes:**
 
-1. [Roads](https://gist.github.com/cwlawlis802/91162fab23848a918d50#1-roads)
-2. [Trails](https://gist.github.com/cwlawlis802/91162fab23848a918d50#2-trails)
-3. [Buildings](https://gist.github.com/cwlawlis802/91162fab23848a918d50#3-buildings)
-4. [Points of interest](https://gist.github.com/cwlawlis802/91162fab23848a918d50#4-points-of-interest)
-5. [Parking lots](https://gist.github.com/cwlawlis802/91162fab23848a918d50#5-parking-lots)
+1. [Roads](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#1-roads)
+2. [Trails](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#2-trails)
+3. [Buildings](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#3-buildings)
+4. [Points of interest](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#4-points-of-interest)
+5. [Parking lots](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#5-parking-lots)
 
 **Questions for us to consider:**
 - What features are missing from the map?
