@@ -100,18 +100,20 @@ surface=ground | RDSURFACE=Native or Dirt | - | - | [link](http://wiki.openstree
 surface=unpaved | RDSURFACE=Unpaved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 surface=paved | RDSURFACE=Paved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 n/a | RDSURFACE=Unknown | n/a | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
-- | RTENUMBER= | - | - | -
+ref= (?) | RTENUMBER= | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:ref)
 nps:unit_code | UNITCODE= | - | - | -
 bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
 tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 
-####Not part of NPS GIS Standards
+####Not part of Roads GIS Standards
 
 Places Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | ------------| --------
 foot=yes/no | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
 horse=yes/no | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
 bicycle=yes/no | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+hgv=yes/no | - | heavy goods vehicle (max allowed mass over 3.5 tonnes) is/is not allowed | [link](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation)
+goods=yes/no | - | light commercial vehicle (max allowed mass up to 3.5 tonnes) is/is not allowed | [link](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation)
 
 ####Not part of OSM/Places Standards
 
@@ -133,19 +135,18 @@ Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 highway=path | - | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
 
+foot=yes/no | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes/no | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes/no | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+snowmobile=yes/no | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+
 ####Detailed
 
 Tag | Description | OSM Wiki
 --- | ----------- | --------
 highway=bridleway | for use primarily by horse riders and pedestrians | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbridleway)
-ref= | road reference number or code | [link](http://wiki.openstreetmap.org/wiki/Key:ref)
-bicycle:conditional=yes @ () | access restrictions for bicycles dependent on a condition; "@" indicates the condition (date/time access conditions) | [link](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) | [date/time link](http://wiki.openstreetmap.org/wiki/Key:opening_hours/specification)
-lcn=yes/proposed | local cycle network | [link](http://wiki.openstreetmap.org/wiki/Key:lcn_ref)
+
 motor_vehicle=yes/no | access restrictions for motor vehicles | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
-motor_vehicle:conditional=yes @ () | access restrictions for motor vehicles dependent on a condition; "@" indicates the condition (date/time access conditions) | [link](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) | [date/time link](http://wiki.openstreetmap.org/wiki/Key:opening_hours/specification)
-snowmobile=yes/no | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
-hgv=yes/no | heavy goods vehicle (max allowed mass over 3.5 tonnes) is/is not allowed | [link](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation)
-goods=yes/no | light commercial vehicle (max allowed mass up to 3.5 tonnes) is/is not allowed | [link](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation)
 
 ###3. Buildings
 
