@@ -131,7 +131,7 @@ REGIONCODE= |
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | TRLNAME= | official_name= | - | -
-highway=path | FEATTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+highway=path | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
 - | TRLSTATUS=Existing | - | - | -
 tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
 tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
@@ -158,7 +158,6 @@ GIS Tag |
 ------- |
 ALTNAMES= | 
 TRLTYPE= | 
-
 
 ####Detailed
 
