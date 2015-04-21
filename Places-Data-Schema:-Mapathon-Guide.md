@@ -4,8 +4,8 @@ This guide is intended to serve as a learning resource and map standard for the 
 
 The schema laid out here was designed from the [Great Smoky Mountains National Park](http://insidemaps.nps.gov/places/edit/#map=10.32/-83.5282/35.6341) (GRSM) data on Places, given Tom's [work to date](http://www.nps.gov/npmap/blog/openstreetmap-in-the-great-smoky-mountains.html). It focuses on our **5 priority data themes:**
 
-1. [Roads](https://gist.github.com/cwlawlis802/91162fab23848a918d50#1-roads--2-trails)
-2. [Trails](https://gist.github.com/cwlawlis802/91162fab23848a918d50#1-roads--2-trails)
+1. [Roads](https://gist.github.com/cwlawlis802/91162fab23848a918d50#1-roads)
+2. [Trails](https://gist.github.com/cwlawlis802/91162fab23848a918d50#2-trails)
 3. [Buildings](https://gist.github.com/cwlawlis802/91162fab23848a918d50#3-buildings)
 4. [Points of interest](https://gist.github.com/cwlawlis802/91162fab23848a918d50#4-points-of-interest)
 5. [Parking lots](https://gist.github.com/cwlawlis802/91162fab23848a918d50#5-parking-lots)
@@ -61,16 +61,13 @@ look up | EDITUSER | -
 hard code to Unrestricted | RESTRICTION | -
 note | NOTES | -
 
+###1. Roads
 
-###1. Roads & 2. Trails
+**UPDATE DESCRIPTION **
 
 Tags are separated into [basic](https://gist.github.com/cwlawlis802/91162fab23848a918d50#basic) (common tags feasible for tracing from imagery) and [detailed](https://gist.github.com/cwlawlis802/91162fab23848a918d50#detailed) (detailed tags more likely to be added by the Park data steward provided local context).
 
 The default road tag is `highway=unclassified` given no context is available (`highway=residential` for roads accessing or around residential areas).
-
-The default trail tag is `highway=path`.
-
-###Roads
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
@@ -120,7 +117,7 @@ goods=yes/no | - | light commercial vehicle (max allowed mass up to 3.5 tonnes) 
 GIS Tag | 
 ------- |
 MAINTAINER= |
-ALTNAME= | 
+ALTNAMES= | 
 ROUTEID= |
 DISTRIBUTE= | 
 FEATUREID= |
@@ -133,12 +130,31 @@ REGIONCODE= |
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
-highway=path | - | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+name= | TRLNAME= | official_name= | - | -
+highway=path | FEATTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+- | TRLSTATUS=Existing | - | - | -
+tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+- | TRLCLASS=Unknown | - | - | -
+foot=yes | TRLUSES=Hiker/Pedestrian | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes | TRLUSES=Pack and Saddle | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes | TRLUSES=Bicycle | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+motorcycle=yes | TRLUSES=Motorcycle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
+atv=yes | TRLUSES=All-Terrain Vehicle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
+motor_vehicle=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
 
-foot=yes/no | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-horse=yes/no | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-bicycle=yes/no | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
-snowmobile=yes/no | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+snowmobile=yes | TRLUSES=Snowmobile | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+
+####Not part of OSM/Places Standards
+
+GIS Tag | 
+------- |
+ALTNAMES= | 
+TRLTYPE= | 
+
 
 ####Detailed
 
