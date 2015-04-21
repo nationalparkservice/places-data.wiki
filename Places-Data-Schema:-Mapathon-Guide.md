@@ -89,15 +89,33 @@ surface=ground | RDSURFACE=Native or Dirt | - | - | [link](http://wiki.openstree
 surface=unpaved | RDSURFACE=Unpaved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 surface=paved | RDSURFACE=Paved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 n/a | RDSURFACE=Unknown | n/a | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
-
+- | RTENUMBER= | - | - | -
+nps:unit_code | UNITCODE= | - | - | -
 
 ####Not part of NPS GIS Standards
 
-Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
----------- | ------- | --------| ------------| --------
-foot=yes/no | n/a | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-horse=yes/no | n/a | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-bicycle=yes/no | n/a | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+Places Tag | OSM Tag | Description | OSM Wiki
+---------- | ------- | --------| --|
+foot=yes/no | - | access restrictions for pedestrians | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes/no | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes/no | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+
+####Not part of OSM/Places Standards
+
+GIS Tag | 
+------- |
+MAINTAINER= |
+ALTNAME= | 
+ROUTEID |
+DISTRIBUTE | 
+FEATUREID |
+ISEXTANT |
+UNITNAME |
+GROUPCODE |
+REGIONCODE |
+
+
+
 
 ###Trails
 
