@@ -102,6 +102,8 @@ surface=paved | RDSURFACE=Paved Other | - | - | [link](http://wiki.openstreetmap
 n/a | RDSURFACE=Unknown | n/a | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 - | RTENUMBER= | - | - | -
 nps:unit_code | UNITCODE= | - | - | -
+bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
+tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 
 ####Not part of NPS GIS Standards
 
@@ -117,16 +119,13 @@ GIS Tag |
 ------- |
 MAINTAINER= |
 ALTNAME= | 
-ROUTEID |
-DISTRIBUTE | 
-FEATUREID |
-ISEXTANT |
-UNITNAME |
-GROUPCODE |
-REGIONCODE |
-
-
-
+ROUTEID= |
+DISTRIBUTE= | 
+FEATUREID= |
+ISEXTANT= |
+UNITNAME= |
+GROUPCODE= |
+REGIONCODE= |
 
 ###Trails
 
