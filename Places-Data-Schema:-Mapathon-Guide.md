@@ -88,12 +88,16 @@ note= | Point_Notes | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 
 ###1. Roads
 
+*Note:* Roads coming in from GIS as `RDCLASS=Local` map to Places as `highway=unclassified`. Roads created in Places as `highway=tertiary` or `highway=residential` or `highway=trunk` map to GIS as `RDCLASS=Local` but nothing maps from GIS to Places as `highway=tertiary` or `highway=residential` or `highway=trunk`.
+
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 highway= | RDCLASS | - | identifying any kind of road, street, or path | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
 highway=road | RDCLASS=Unknown | - | generally usable by motor vehicles, lower in hierarchy than tertiary roads but not residential streets or agricultural tracks; the default for roads lacking further context | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Droad)
 highway=unclassified | RDCLASS=Local | - | for access to or around residential areas | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3unclassified)
+highway=residential | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dresidential)
+highway=trunk | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrunk)
 highway=primary | RDCLASS=Primary | - |a major highway linking large towns, normally with at least two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
 highway=secondary | RDCLASS=Secondary | - | a highway not part of a major route but forming a link in the national route network, normally with two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dsecondary)
 highway=tertiary | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
