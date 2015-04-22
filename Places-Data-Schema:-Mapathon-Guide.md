@@ -98,9 +98,13 @@ highway=road | RDCLASS=Unknown | - | generally usable by motor vehicles, lower i
 highway=unclassified | RDCLASS=Local | - | for access to or around residential areas | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3unclassified)
 highway=residential | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dresidential)
 highway=trunk | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrunk)
+highway=trunk_link | RDCLASS=Local | " | - | [link](http://wiki.openstreetmap.org/wiki/Highway_link) 
 highway=primary | RDCLASS=Primary | - |a major highway linking large towns, normally with at least two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
+highway=primary_link | RDCLASS=Primary | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
 highway=secondary | RDCLASS=Secondary | - | a highway not part of a major route but forming a link in the national route network, normally with two lanes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dsecondary)
+highway=secondary_link | RDCLASS=Secondary | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
 highway=tertiary | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
+highway=tertiary_link | RDCLASS=Local | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
 highway=service | RDCLASS=Service | - | for access to another feature e.g. building, campsite, parking, etc | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dservice)
 highway=road, 4wd_only=yes | RDCLASS=4WD | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:4wd_only%3Dyes)
 highway=road, access=private | RDCLASS=Private | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dprivate)
@@ -169,6 +173,7 @@ highway=track, motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | " 
 highway=track, atv=yes | TRLUSES=All-Terrain Vehicle or or TRLUSE_ATV=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
 highway=track, 4wd_only=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width or TRLUSE_4WD=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
 piste:type=nordic | TRLUSES=Cross-Country Ski or TRLUSE_NORDIC=Yes | defaults to highway=path, piste:type=nordic otherwise highway=track, piste:type=nordic | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
+piste:type=downhill | TRLUSES=Downhill Ski or TRLUSE_DOWNHILL=Yes | defaults to highway=path, piste:type=downhill otherwise highway=track, piste:type=nordic | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
 highway=track, piste:type=sleigh | TRLUSES=Dog Sled or TRLUSE_DOGSLED=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 piste:type=hike | TRLUSES=Snowshoe or TRLUSE_SNOWSHOE=Yes | defaults to highway=path, piste:type=hike otherwise highway=track, piste:type=hike | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 highway=track, snowmobile=yes | TRLUSES=Snowmobile or TRLUSE_SNOWMOBILE=Yes | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
@@ -200,6 +205,8 @@ OpenStreetMap's points of interest wiki can be found [here](http://wiki.openstre
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | ------- | ----------- | --------
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+entrance=yes | FEATTYPE=Entrance point | " | - | -
+
 aeroway=aerodrome | POITYPE=Airport | " | - | -
 amenity=theatre, theatre=type=amphi | POITYPE=Amphitheater | " | - | -
 building=apartments | POITYPE=Apartments | " | - | -
@@ -209,6 +216,8 @@ natural=beach | POITYPE=Beach | " | - | -
 highway=track, bicycle=yes | POITYPE=Bicycle Trail | " | - | - 
 leisure=slipway | POITYPE=Boat Launch | " | - | - 
 building=yes | POITYPE=Building | " | - | - 
+
+
 
 amenity= | POITYPE= | - | classify the amenities of a point of interest/community facility | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
 
