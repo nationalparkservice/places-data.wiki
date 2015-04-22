@@ -147,10 +147,12 @@ REGIONCODE= |
 
 ###2. Trails
 
+
+
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | TRLNAME= | official_name= | - | -
-highway=path | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+highway=track | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
 - | TRLSTATUS=Existing | - | - | -
 tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
@@ -158,18 +160,18 @@ tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstree
 tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 - | TRLCLASS=Unknown | - | - | -
-foot=yes | TRLUSES=Hiker/Pedestrian | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-horse=yes | TRLUSES=Pack and Saddle | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-bicycle=yes | TRLUSES=Bicycle | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
-motorcycle=yes | TRLUSES=Motorcycle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
-atv=yes | TRLUSES=All-Terrain Vehicle | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
-motor_vehicle=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
-piste:type=nordic | TRLUSES=Cross-Country Ski | - | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
-piste:type=sleigh | TRLUSES=Dog Sled | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
-piste:type=hike | TRLUSES=Snowshoe | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
-snowmobile=yes | TRLUSES=Snowmobile | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
-motorboat=yes | TRLUSES=Motorized Watercraft | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorboat)
-canoe=yes | TRLUSES=Non-Motorized Watercraft | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
+highway=track, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | highway=path, foot=yes if track only tagged with foot=yes | - | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+horse=yes | TRLUSES=Pack and Saddle or or TRLUSE_HORSE=Yes | highway=track | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+bicycle=yes | TRLUSES=Bicycle or or TRLUSE_BICYCLE=Yes | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
+atv=yes | TRLUSES=All-Terrain Vehicle or or TRLUSE_ATV=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
+motor_vehicle=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width or TRLUSE_4WD=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
+piste:type=nordic | TRLUSES=Cross-Country Ski or TRLUSE_NORDIC=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
+piste:type=sleigh | TRLUSES=Dog Sled or TRLUSE_DOGSLED=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+piste:type=hike | TRLUSES=Snowshoe or TRLUSE_SNOWSHOE=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+snowmobile=yes | TRLUSES=Snowmobile or TRLUSE_SNOWMOBILE=Yes | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+motorboat=yes | TRLUSES=Motorized Watercraft or TRLUSE_MOTORBOAT=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorboat)
+canoe=yes | TRLUSES=Non-Motorized Watercraft or TRLUSE_CANOE=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 
 ####Not part of OSM/Places Standards
 
@@ -196,7 +198,16 @@ OpenStreetMap's points of interest wiki can be found [here](http://wiki.openstre
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | ------- | ----------- | --------
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+aeroway=aerodrome | POITYPE=Airport | " | - | -
+amenity=theatre, theatre=type=amphi | POITYPE=Amphitheater | " | - | -
+building=apartments | POITYPE=Apartments | " | - | -
+building=apartments | POITYPE=Apartments | " | - | -
+landuse=basin | POITYPE=Basin | " | - | -                        
+natural=beach | POITYPE=Beach | " | - | -
+highway=track, bicycle=yes | POITYPE=Bicycle Trail | " | - | - 
+
 amenity= | POITYPE= | - | classify the amenities of a point of interest/community facility | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
+
 
 
 
