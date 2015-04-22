@@ -152,11 +152,11 @@ Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 name= | TRLNAME= | official_name= | - | -
 highway=path | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
 - | TRLSTATUS=Existing | - | - | -
-tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
-tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
-tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
-tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
-tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Proposed_features/grade1-5)
+tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 - | TRLCLASS=Unknown | - | - | -
 foot=yes | TRLUSES=Hiker/Pedestrian | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
 horse=yes | TRLUSES=Pack and Saddle | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
