@@ -90,6 +90,8 @@ note= | Point_Notes | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 
 *Note:* Roads coming in from GIS as `RDCLASS=Local` map to Places as `highway=unclassified`. Roads created in Places as `highway=tertiary` or `highway=residential` or `highway=trunk` map to GIS as `RDCLASS=Local` but nothing maps from GIS to Places as `highway=tertiary` or `highway=residential` or `highway=trunk`.
 
+*Note:* Road links coming in from Places as `highway=x_link` map to GIS with the Tag associated below. Nothing from GIS maps to Places as `highway=x_link`.
+
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
