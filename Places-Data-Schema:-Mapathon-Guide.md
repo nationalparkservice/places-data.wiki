@@ -169,9 +169,9 @@ highway=track, motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | " 
 highway=track, atv=yes | TRLUSES=All-Terrain Vehicle or or TRLUSE_ATV=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
 highway=track, 4wd_only=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width or TRLUSE_4WD=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
 piste:type=nordic | TRLUSES=Cross-Country Ski or TRLUSE_NORDIC=Yes | defaults to highway=path, piste:type=nordic otherwise highway=track, piste:type=nordic | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
-piste:type=sleigh | TRLUSES=Dog Sled or TRLUSE_DOGSLED=Yes | defaults to highway=path, piste:type=sleigh otherwise highway=track, piste:type=sleigh | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+highway=track, piste:type=sleigh | TRLUSES=Dog Sled or TRLUSE_DOGSLED=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 piste:type=hike | TRLUSES=Snowshoe or TRLUSE_SNOWSHOE=Yes | defaults to highway=path, piste:type=hike otherwise highway=track, piste:type=hike | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
-snowmobile=yes | TRLUSES=Snowmobile or TRLUSE_SNOWMOBILE=Yes | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
+highway=track, snowmobile=yes | TRLUSES=Snowmobile or TRLUSE_SNOWMOBILE=Yes | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
 motorboat=yes | TRLUSES=Motorized Watercraft or TRLUSE_MOTORBOAT=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorboat)
 canoe=yes | TRLUSES=Non-Motorized Watercraft or TRLUSE_CANOE=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 
