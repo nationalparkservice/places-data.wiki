@@ -103,7 +103,7 @@ highway=secondary | RDCLASS=Secondary | - | a highway not part of a major route 
 highway=tertiary | RDCLASS=Local | - | roads connecting smaller settlements or connecting minor streets to major roads | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtertiary)
 highway=service | RDCLASS=Service | - | for access to another feature e.g. building, campsite, parking, etc | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dservice)
 highway=road, 4wd_only=yes | RDCLASS=4WD | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:4wd_only%3Dyes)
-access=private | RDCLASS=Private | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dprivate)
+highway=road, access=private | RDCLASS=Private | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dprivate)
 oneway=yes | ONEWAY=With Digitized | - | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 oneway=yes | ONEWAY=Against Digitized | - | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 oneway=no | ONEWAY=NULL | - | oneway access restriction on highways or other linear features | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
