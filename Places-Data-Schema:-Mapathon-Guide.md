@@ -157,10 +157,13 @@ REGIONCODE= |
 
 ###2. Trails
 
+*Note:* We need to determine what GIS Tag will be mapped to `highway=track` in Places. Nothing will be mapped from GIS to Places as `highway=track`.
+
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | TRLNAME= | official_name= | - | -
 highway=path | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+highway=track | *TBD* | " | - | -
 - | TRLSTATUS=Existing | - | - | -
 tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
@@ -208,7 +211,6 @@ Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | ------- | ----------- | --------
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 entrance=yes | FEATTYPE=Entrance point | " | - | -
-
 aeroway=aerodrome | POITYPE=Airport | " | - | -
 amenity=theatre, theatre=type=amphi | POITYPE=Amphitheater | " | - | -
 building=apartments | POITYPE=Apartments | " | - | -
@@ -218,6 +220,7 @@ natural=beach | POITYPE=Beach | " | - | -
 highway=track, bicycle=yes | POITYPE=Bicycle Trail | " | - | - 
 leisure=slipway | POITYPE=Boat Launch | " | - | - 
 building=yes | POITYPE=Building | " | - | - 
+highway=footway, footway=sidewalk | POITYPE=Sidewalk | " | line only | [link](http://wiki.openstreetmap.org/wiki/Tag:footway%3Dsidewalk)
 
 
 
