@@ -155,7 +155,7 @@ tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstree
 tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=(TBD) | TRLCLASS=Unknown | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 nps:trluses= | TRLUSES | - | Mode of travel that is actively allowed on a trail, based on its design and management. These are allowed uses unless specifically prohibited. | -
-highway=path, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | - | access permission for foot traffic | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+highway=path, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | defaults to highway=path, foot=yes otherwise highway=track, foot=yes | access permission for foot traffic | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
 highway=track, horse=yes | TRLUSES=Pack and Saddle or TRLUSE_HORSE=Yes | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
 highway=track, bicycle=yes | TRLUSES=Bicycle or TRLUSE_BICYCLE=Yes | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
 highway=track, motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | - | access restrictions for motorcycles | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
