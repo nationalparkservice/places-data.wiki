@@ -250,7 +250,6 @@ natural=geyser | POITYPE=Geyser | " | - | [link](http://wiki.openstreetmap.org/w
 natural=glacier | POITYPE=Glacier | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dglacier)
 leisure=golf_course | POITYPE=Golf Course | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
 building=greenhouse | POITYPE=Greenhouse | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgreenhouse)
-
 building=office, office=government, function=headquarters | POITYPE=Headquarters | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Doffice)
 building=yes, historic=building | POITYPE=Historic Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:historic%3Dbuilding)
 building=hospital | POITYPE=Hospital Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dhospital)
