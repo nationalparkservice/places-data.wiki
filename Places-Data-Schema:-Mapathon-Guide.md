@@ -36,7 +36,9 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 
 ##Map Standards
 
+
 ###NPS Internal Tags Common to All Data Standards
+
 
 *Note: Some of these do not currently exist as tags in the building database.*
 
@@ -74,6 +76,7 @@ nps:verified | - | - | verified data (?) | -
 
 
 ###1. Roads
+
 
 *Note:* Roads coming in from GIS as `RDCLASS=Local` map to Places as `highway=unclassified`. Roads created in Places as `highway=tertiary` or `highway=residential` or `highway=trunk` map to GIS as `RDCLASS=Local` but nothing maps from GIS to Places as `highway=tertiary` or `highway=residential` or `highway=trunk`.
 
@@ -129,7 +132,9 @@ tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 
 ###2. Trails
 
+
 *Note:* We need to determine what GIS Tag will be mapped to `highway=track` in Places. Nothing will be mapped from GIS to Places as `highway=track`.
+
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
