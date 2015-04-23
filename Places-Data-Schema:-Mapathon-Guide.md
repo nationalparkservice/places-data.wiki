@@ -208,130 +208,113 @@ OpenStreetMap's points of interest wiki can be found [here](http://wiki.openstre
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | ------- | ----------- | --------
 name= | POINAME | official_name= | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-entrance=yes | FEATTYPE=Entrance point | " | - | -
-aeroway=aerodrome | POITYPE=Airport | " | - | -
-amenity=theatre, theatre=type=amphi | POITYPE=Amphitheater | " | - | -
-building=apartments | POITYPE=Apartments | " | - | -
-building=barn | POITYPE=Barn | " | - | -
-landuse=basin | POITYPE=Basin | " | - | -                        
-natural=beach | POITYPE=Beach | " | - | -
-highway=track, bicycle=yes | POITYPE=Bicycle Trail | " | - | - 
-leisure=slipway | POITYPE=Boat Launch | " | - | - 
-building=yes | POITYPE=Building | " | - | - 
-building=construction | POITYPE=Building Under Construction | " | - | [link]
-building=bunker | POITYPE=Bunker | " | - | [link]                     
-highway=bus_stop | POITYPE=Bus Stop / Shuttle Stop | " | - | [link]   
-building=cabin | POITYPE=Cabin | " | - | [link]                      
-leisure=firepit | POITYPE=Campfire | " | - | [link]                   
-tourism=camp_site | POITYPE=Campground | " | - | [link]                 
-tourism=camp_site, camp_site=pitch | POITYPE=Campsite | " | - | [link]                   
-access=canoe | POITYPE=Canoe Access | " | - | [link]               
-building=cathedral | POITYPE=Cathedral | " | - | [link]                  
-cemetery=grave | POITYPE=Cemetery | " | - | [link]                   
-building=chapel | POITYPE=Chapel | " | - | [link]                     
-building=church | POITYPE=Church | " | - | [link]                     
-building=commercial | POITYPE=Commercial Building | " | - | [link]
-building=detached | POITYPE=Detached Home | " | - | [link]              
-building=dormitory | POITYPE=Dormitory | " | - | [link]
-amenity=drinking_water | POITYPE=Drinking Water | " | - | [link]             
-natural=dune | POITYPE=Dune | " | - | [link]                       
-emergency=phone | POITYPE=Emergency Telephone | " | - | [link]        
-barrier=entrance | POITYPE=Entrance Station | " | - | [link]
-amenity=first_aid | POITYPE=First Aid Station | " | - | [link]          
-leisure=fishing | POITYPE=Fishing | " | - | [link]                    
-amenity=food_court | POITYPE=Food Service | " | - | [link]               
-landuse=forest | POITYPE=Forest | " | - | [link]                     
-historic=archaeological_site, site_type=fortification, fortification_type=hill_fort | POITYPE=Fortification / Hill Fort | " | - | [link]
+entrance=yes | FEATTYPE=Entrance point | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:entrance)
+aeroway=aerodrome | POITYPE=Airport | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:aeroway%3Daerodrome)
+amenity=theatre, theatre:type=amphi | POITYPE=Amphitheater | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtheatre)
+building=apartments | POITYPE=Apartments | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dapartments)
+building=barn | POITYPE=Barn | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dbarn)
+landuse=basin | POITYPE=Basin | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:landuse%3Dbasin)
+natural=beach | POITYPE=Beach | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dbeach)
+highway=track, bicycle=yes | POITYPE=Bicycle Trail | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+leisure=slipway | POITYPE=Boat Launch | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dslipway)
+building=yes | POITYPE=Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:building)
+building=construction | POITYPE=Building Under Construction | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dconstruction)
+building=bunker | POITYPE=Bunker | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dbunker)
+highway=bus_stop | POITYPE=Bus Stop / Shuttle Stop | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbus_stop)
+building=cabin | POITYPE=Cabin | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dcabin)
+leisure=firepit | POITYPE=Campfire | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dfirepit)
+tourism=camp_site | POITYPE=Campground | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site)
+tourism=camp_site, camp_site=pitch | POITYPE=Campsite | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site)
+access=canoe | POITYPE=Canoe Access | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dcanoe)
+building=cathedral | POITYPE=Cathedral | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dcathedral)
+cemetery=grave | POITYPE=Cemetery | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:cemetery%3Dgrave)
+building=chapel | POITYPE=Chapel | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dchapel)
+building=church | POITYPE=Church | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dchurch)
+building=commercial | POITYPE=Commercial Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dcommercial)
+building=detached | POITYPE=Detached Home | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Ddetached)
+building=dormitory | POITYPE=Dormitory | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Ddormitory)
+amenity=drinking_water | POITYPE=Drinking Water | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
+natural=dune | POITYPE=Dune | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Ddune)
+emergency=phone | POITYPE=Emergency Telephone | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:emergency%3Dphone)
+barrier=entrance | POITYPE=Entrance Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:barrier%3Dentrance)
+amenity=first_aid | POITYPE=First Aid Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfirst_aid)
+leisure=fishing | POITYPE=Fishing | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dfishing)
+amenity=food_court | POITYPE=Food Service | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfood_court)
+landuse=forest | POITYPE=Forest | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:landuse%3Dforest)
+historic=archaeological_site, site_type=fortification, fortification_type=hill_fort | POITYPE=Fortification / Hill Fort | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:historic%3Darchaeological_site)
 highway=footway, footway=sidewalk | POITYPE=Sidewalk | " | line only | [link](http://wiki.openstreetmap.org/wiki/Tag:footway%3Dsidewalk)
-building=garage | POITYPE=Garage | " | - | [link]                     
-building=garages | POITYPE=Garages | " | - | [link]                    
-amenity=fuel | POITYPE=Gas Station | " | - | [link]                
-natural=geyser | POITYPE=Geyser | " | - | [link]                     
-natural=glacier | POITYPE=Glacier | " | - | [link]                    
-leisure=golf_course | POITYPE=Golf Course | " | - | [link]                
-building=greenhouse | POITYPE=Greenhouse | " | - | [link]                 
-building=office, office=government, function=headquarters | POITYPE=Headquarters | " | - | [link]
-building=yes, historic=building | POITYPE=Historic Building | " | - | [link]
-building=hospital | POITYPE=Hospital Building | " | - | [link]          
-amenity=hospital | POITYPE=Hospital Grounds | " | - | [link]           
-building=hotel | POITYPE=Hotel Building | " | - | [link]             
-building=house | POITYPE=House | " | - | [link]                      
-building=hut | POITYPE=Hut | " | - | [link]                        
-leisure=ice_rink | POITYPE=Ice Rink | " | - | [link]                   
-building=industrial | POITYPE=Industrial Building | " | - | [link]        
-tourism=information | POITYPE=Information | " | - | [link]                
-tourism=information, information=map | POITYPE=Information | " | - | [link]                
-place=island | POITYPE=Island | " | - | [link]                     
-tourism=alpine_hut | POITYPE=Lodge | " | - | [link]                      
-tourism=hotel | POITYPE=Lodging | " | - | [link]                    
-leisure=marina | POITYPE=Marina | " | - | [link]                     
-railway=subway_entrance | POITYPE=Metro Stop / Subway Entrance | " | - | [link]
-historic=monument | POITYPE=Monument | " | - | [link]                                
-building=office | POITYPE=Office | " | - | [link]
-natural=peak | POITYPE=Peak | " | - | [link]                       
-tourism=picnic_site | POITYPE=Picnic Area | " | - | [link]                
-natural=landform, landform=plateau | POITYPE=Plateau | " | - | [link]                    
-amenity=post_office | POITYPE=Post Office | " | - | [link]                
-natural=grassland, grassland=prarie | POITYPE=Prarie | " | - | [link]
-building=public | POITYPE=Public Building | " | - | [link]            
-tourism=camp_site, caravans=yes | POITYPE=RV Campground | " | - | [link]              
-emergency=water_tank | POITYPE=Radiator Water | " | - | [link]             
-amenity=ranger_station | POITYPE=Ranger Station | " | - | [link]             
-amenity=recycling | POITYPE=Recycling | " | - | [link]                  
-building=residential | POITYPE=Residential Building | " | - | [link]
-amenity=toilets | POITYPE=Restroom | " | - | [link]                   
-building=retail | POITYPE=Retail Building | " | - | [link]            
-natural=ridge | POITYPE=Ridge | " | - | [link]
-building=terrace | POITYPE=Row Houses | " | - | [link]                 
-sport=sailing | POITYPE=Sailing | " | - | [link]                    
-amenity=dumpstation | POITYPE=Sanitary Disposal Station | " | - | [link]  
-building=school | POITYPE=School Building | " | - | [link]            
-sport=scuba_diving | POITYPE=Scuba Driving | " | - | [link]
-tourism=information, information=guidepost | POITYPE=Self-guiding Trail | " | - | [link]
-building=shed | POITYPE=Shed | " | - | [link]                       
-amenity=shelter, building=hut, tourism=camp_site | POITYPE=Shelter | " | - | [link]
-amenity=shower | POITYPE=Showers | " | - | [link]
-highway=footway, footway=sidewalk | POITYPE=Sidewalk | " | - | [link]
-building=stable | POITYPE=Stable | " | - | [link]                     
-building=static_caravan | POITYPE=Static Mobile Home | " | - | [link]         
-shop=general | POITYPE=Store | " | - | [link]                      
-sport=swimming | POITYPE=Swimming Area | " | - | [link]              
-amenity=telephone | POITYPE=Telephone | " | - | [link]
-highway=traffic_signals | POITYPE=Traffic Signals | " | - | [link]
-highway=trailhead | POITYPE=Trailhead | " | - | [link]                  
-building=train_station | POITYPE=Train Station | " | - | [link]
-highway=turning_circle | POITYPE=Turning Circle | " | - | [link]
-building=university | POITYPE=University Building | " | - | [link]
-natural=valley | POITYPE=Valley | " | - | [link]                     
-tourism=information, information=office | POITYPE=Visitor Center | " | - | [link]             
-building=warehouse | POITYPE=Warehouse | " | - | [link]                  
-amenity=waste_basket | POITYPE=Waste Basket | " | - | [link]               
-waterway=waterfall | POITYPE=Waterfall | " | - | [link]                  
-natural=wetland | POITYPE=Wetland | " | - | [link]                    
-wheelchair=yes | POITYPE=Wheelchair Accessible | " | - | [link]      
-wifi=yes | POITYPE=Wifi | " | - | [link]                       
-sport=windsurfing | POITYPE=Wind Surfing Area | " | - | [link]
-piste:type=nordic | POITYPE=Crosscountry Skiing | " | - | [link]        
-piste:type=downhill | POITYPE=Downhill Skiing | " | - | [link]            
-piste:type=sled | POITYPE=Sledding | " | - | [link]                   
+building=garage | POITYPE=Garage | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarage)
+building=garages | POITYPE=Garages | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
+amenity=fuel | POITYPE=Gas Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfuel)
+natural=geyser | POITYPE=Geyser | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:naturak%3Dgeyser)
+natural=glacier | POITYPE=Glacier | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dglacier)
+leisure=golf_course | POITYPE=Golf Course | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
+building=greenhouse | POITYPE=Greenhouse | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgreenhouse)
 
-
-highway=milestone | one of a series of numbered markers placed along a road or boundary at intervals (also known as mile markers) | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dmilestone)
-amenity= | POITYPE= | - | classify the amenities of a point of interest/community facility | [link](http://wiki.openstreetmap.org/wiki/Key:amenity)
-amenity=animal_shelter | animal shelter | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Danimal_shelter)
-amenity=clinic | clinic | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dclinic)
-amenity=community_centre | community center | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dcommunity_centre)
-amenity=courthouse | courthouse | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dcourthouse)
-amenity=fire_station | fire station | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dfire_station)
-amenity=food_court | food court | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dfood_court)
-amenity=library | library | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dlibrary)
-amenity=police | police station | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dpolice)
-amenity=post_office | post office | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dpost_office)
-amenity=ranger_station | ranger station | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dranger_station)
-amenity=restaurant | restaurant | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Drestaurant)
-amenity=shelter | shelter | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dshelter)
-amenity=theatre | theater | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dtheatre)
-amenity=toilets | restroom | [link](http://wiki.openstreetmap.org/wiki/Key:amenity%3Dtoilets)
+building=office, office=government, function=headquarters | POITYPE=Headquarters | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Doffice)
+building=yes, historic=building | POITYPE=Historic Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:historic%3Dbuilding)
+building=hospital | POITYPE=Hospital Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dhospital)
+amenity=hospital | POITYPE=Hospital Grounds | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dhospital)
+building=hotel | POITYPE=Hotel Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dhotel)
+building=house | POITYPE=House | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dhouse)
+building=hut | POITYPE=Hut | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dhut)
+leisure=ice_rink | POITYPE=Ice Rink | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dice_rink)
+building=industrial | POITYPE=Industrial Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dindustrial)
+tourism=information | POITYPE=Information | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dinformation)
+tourism=information, information=map | POITYPE=Information | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:information%3Dmap)
+place=island | POITYPE=Island | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:place%3Disland)
+tourism=alpine_hut | POITYPE=Lodge | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dalpine_hut)
+tourism=hotel | POITYPE=Lodging | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dhotel)
+leisure=marina | POITYPE=Marina | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dmarina)
+railway=subway_entrance | POITYPE=Metro Stop / Subway Entrance | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:railway%3Dsubway_entrance)
+historic=monument | POITYPE=Monument | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
+building=office | POITYPE=Office | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Doffice)
+natural=peak | POITYPE=Peak | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dpeak)
+tourism=picnic_site | POITYPE=Picnic Area | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dpicnic_site)
+natural=landform, landform=plateau | POITYPE=Plateau | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dlandform)
+amenity=post_office | POITYPE=Post Office | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dpost_office)
+natural=grassland, grassland=prarie | POITYPE=Prarie | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dgrassland)
+building=public | POITYPE=Public Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dpublic)
+tourism=camp_site, caravans=yes | POITYPE=RV Campground | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site)
+emergency=water_tank | POITYPE=Radiator Water | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:emergency%3Dwater_tank)
+amenity=ranger_station | POITYPE=Ranger Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dranger_station)
+amenity=recycling | POITYPE=Recycling | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Drecycling)
+building=residential | POITYPE=Residential Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
+amenity=toilets | POITYPE=Restroom | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets)
+building=retail | POITYPE=Retail Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dretail)
+natural=ridge | POITYPE=Ridge | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dridge)
+building=terrace | POITYPE=Row Houses | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dterrace)
+sport=sailing | POITYPE=Sailing | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:sport%3Dsailing)
+amenity=dumpstation | POITYPE=Sanitary Disposal Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddumpstation)
+building=school | POITYPE=School Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dschool)
+sport=scuba_diving | POITYPE=Scuba Driving | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:sport%3Dscuba_diving)
+tourism=information, information=guidepost | POITYPE=Self-guiding Trail | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:information%3Dguidepost)
+building=shed | POITYPE=Shed | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dshed)
+amenity=shelter, building=hut, tourism=camp_site | POITYPE=Shelter | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dshelter)
+amenity=shower | POITYPE=Showers | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dshower)
+highway=footway, footway=sidewalk | POITYPE=Sidewalk | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dfootway)
+building=stable | POITYPE=Stable | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dstable)
+building=static_caravan | POITYPE=Static Mobile Home | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dstatic_caravan)
+shop=general | POITYPE=Store | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:shop%3Dgeneral)
+sport=swimming | POITYPE=Swimming Area | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:sport%3Dswimming)
+amenity=telephone | POITYPE=Telephone | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtelephone)
+highway=traffic_signals | POITYPE=Traffic Signals | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtraffic_signals)
+highway=trailhead | POITYPE=Trailhead | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrailhead)
+building=train_station | POITYPE=Train Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dtrain_station)
+highway=turning_circle | POITYPE=Turning Circle | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dturning_circle)
+building=university | POITYPE=University Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Duniversity)
+natural=valley | POITYPE=Valley | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dvalley)
+tourism=information, information=office | POITYPE=Visitor Center | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dinformation)
+building=warehouse | POITYPE=Warehouse | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dwarehouse)
+amenity=waste_basket | POITYPE=Waste Basket | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dwaste_basket)
+waterway=waterfall | POITYPE=Waterfall | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:waterway%3Dwaterfall)
+natural=wetland | POITYPE=Wetland | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:natural%3Dwetland)
+wheelchair=yes | POITYPE=Wheelchair Accessible | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:wheelchair#wheelchair.3Dyes)
+wifi=yes | POITYPE=Wifi | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:internet_access)
+sport=windsurfing | POITYPE=Wind Surfing Area | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:sport%3Dwindsurfing)
+piste:type=nordic | POITYPE=Crosscountry Skiing | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+piste:type=downhill | POITYPE=Downhill Skiing | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+piste:type=sled | POITYPE=Sledding | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 
 ###5. Parking lots
 
