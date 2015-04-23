@@ -7,8 +7,8 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 1. [Roads](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#1-roads)
 2. [Trails](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#2-trails)
 3. [Buildings](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#3-buildings)
-4. [Points of interest](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#4-points-of-interest)
-5. [Parking lots](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#5-parking-lots)
+4. [Points of Interest (POI)](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#4-points-of-interest)
+5. [Parking Lots](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#5-parking-lots)
 
 **Questions for us to consider:**
 - What features are missing from the map?
