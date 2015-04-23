@@ -68,7 +68,7 @@ nps:source_system= | n/a | - | Set in Places. | -
 nps:fcat  | - | - | deprecated | -
 nps:fmss_id  | - | - | deprecated | -
 nps:building_id  | - | - | deprecated | -
-nps:verified | - | verified data (?) | -
+nps:verified | - | - | verified data (?) | -
 
 
 ####Building specific
