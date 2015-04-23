@@ -20,7 +20,6 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 ##References
 
 ###Data
-
 [Data Seed Tracking google doc](https://docs.google.com/a/partner.nps.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit#gid=489375242)
 
 ###NPS OpenStreetMap Wikis
@@ -34,8 +33,12 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 [JOSM guide via OSM wiki](http://wiki.openstreetmap.org/wiki/JOSM/Guide)  
 [iD guide via learnOSM](http://learnosm.org/en/editing/id-editor/)
 
-##Map Standards
+###NPS Draft Spatial Data Standards
+[NPS Roads Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/_layouts/WordViewer.aspx?id=/sites/IR/RIM/Standards%20Repository/GIS%20Standards/Transportation/DRAFT_NPS_RoadSpatialDataStandard_20150311.docx)
+[NPS Trails Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/EGIS/Library/Data%20Layers%20and%20Standards/Trails/2015/Park_Trails_GIS_Implementation_Standard.docx)
 
+
+##Map Standards
 
 ###NPS Internal Tags Common to All Data Standards
 
@@ -138,38 +141,37 @@ tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
-name= | TRLNAME= | official_name= | - | -
-highway=path | TRLTYPE=Park Trail Centerline | - | generic path open to all non-motorized vehicles; the default for trails | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
-highway=track | *TBD* | " | - | -
-- | TRLSTATUS=Existing | - | - | -
-tracktype=grade5 | TRLCLASS=Trail Class 1 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+name= | TRLNAME= | official_name= | Common name of trail. | [link](http://wiki.openstreetmap.org/wiki/Key:name)
+nps:trlaltnames= | TRLALTNAMES= | - | Additional values for name. | -
+nps:trlfeattype= | TRLFEATTYPE=Park Trail Centerline | - | Category or type of trail represented by the trail geometry. | -
+highway=path | (TBD) | - | Default for trails with foot access only. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
+highway=track | (TBD) | - | Default for trails with any access besides foot access. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrack)
+nps:trlstatus= | TRLSTATUS= | - | Current physical state of being of the trail or trail segment. Set to Existing in Places. | -
+nps:trltype= | TRLTYPE= | - | A category that reflects the predominant trail surface and general mode of travel if accompanied by a trail. A fundamental trail category. Set according to trluses in Places. | -
+tracktype=grade5 | TRLCLASS=Trail Class 1 | - | The prescribed scale of development for a trail, representing its intended design and management standards. A fundamental trail category. | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-- | TRLCLASS=Unknown | - | - | -
-foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | highway=path, foot=yes | - | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
-highway=track, horse=yes | TRLUSES=Pack and Saddle or or TRLUSE_HORSE=Yes | " | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
-highway=track, bicycle=yes | TRLUSES=Bicycle or or TRLUSE_BICYCLE=Yes | " | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
-highway=track, motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
-highway=track, atv=yes | TRLUSES=All-Terrain Vehicle or or TRLUSE_ATV=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:atv)
-highway=track, 4wd_only=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width or TRLUSE_4WD=Yes | " | - | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
-piste:type=nordic | TRLUSES=Cross-Country Ski or TRLUSE_NORDIC=Yes | defaults to highway=path, piste:type=nordic otherwise highway=track, piste:type=nordic | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
-piste:type=downhill | TRLUSES=Downhill Ski or TRLUSE_DOWNHILL=Yes | defaults to highway=path, piste:type=downhill otherwise highway=track, piste:type=nordic | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
+tracktype=(TBD) | TRLCLASS=Unknown | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+nps:trluses= | TRLUSES | - | Mode of travel that is actively allowed on a trail, based on its design and management. These are allowed uses unless specifically prohibited. | -
+highway=path, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | - | access permission for foot traffic | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
+highway=track, horse=yes | TRLUSES=Pack and Saddle or TRLUSE_HORSE=Yes | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
+highway=track, bicycle=yes | TRLUSES=Bicycle or TRLUSE_BICYCLE=Yes | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
+highway=track, motorcycle=yes | TRLUSES=Motorcycle or TRLUSE_MOTORCYCLE=Yes | - | access restrictions for motorcycles | [link](http://wiki.openstreetmap.org/wiki/Key:motorcycle)
+highway=track, atv=yes | TRLUSES=All-Terrain Vehicle or TRLUSE_ATV=Yes | - | access restrictions for all-terrain vehicles| [link](http://wiki.openstreetmap.org/wiki/Key:atv)
+highway=track, 4wd_only=yes | TRLUSES=Four-Wheel Drive Vehicle > 50" in Tread Width or TRLUSE_4WD=Yes | - | access restrictions for four-wheel drive vehicles | [link](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle)
+highway=path, piste:type=nordic | TRLUSES=Cross-Country Ski or TRLUSE_NORDIC=Yes | defaults to highway=path, piste:type=nordic otherwise highway=track, piste:type=nordic  | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
+highway=path, piste:type=downhill | TRLUSES=Downhill Ski or TRLUSE_DOWNHILL=Yes | defaults to highway=path, piste:type=downhill otherwise highway=track, piste:type=downhill | - | [link](http://wiki.openstreetmap.org/wiki/Piste_Maps#Type)
 highway=track, piste:type=sleigh | TRLUSES=Dog Sled or TRLUSE_DOGSLED=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
-piste:type=hike | TRLUSES=Snowshoe or TRLUSE_SNOWSHOE=Yes | defaults to highway=path, piste:type=hike otherwise highway=track, piste:type=hike | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
+highway=path, piste:type=hike | TRLUSES=Snowshoe or TRLUSE_SNOWSHOE=Yes | defaults to highway=path, piste:type=hike otherwise highway=track, piste:type=hike | - | [link](http://wiki.openstreetmap.org/wiki/Key:piste:type)
 highway=track, snowmobile=yes | TRLUSES=Snowmobile or TRLUSE_SNOWMOBILE=Yes | - | access permission for snowmobiles | [link](http://wiki.openstreetmap.org/wiki/Key:snowmobile)
 motorboat=yes | TRLUSES=Motorized Watercraft or TRLUSE_MOTORBOAT=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:motorboat)
 canoe=yes | TRLUSES=Non-Motorized Watercraft or TRLUSE_CANOE=Yes | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 
-####Not part of OSM/Places Standards
-
-GIS Tag | 
-------- |
-ALTNAMES= | 
-TRLTYPE= | 
 
 ###3. Buildings
+
 
 The default building tag is `building=yes`.
 
