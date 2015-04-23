@@ -65,7 +65,6 @@ nps:edituser= | EDITUSER= | - | User who last edited the feature. Set in Places.
 nps:featureid= | FEATUREID= | - | Associated attributes can be linked using this ID (this ID is not FMSS related). Used primarily for national program data management.| -
 nps:source_id= | GEOMETRYID= | - | A unique identifier for the geometry (feature). Used primarily for national program data management.| -
 nps:source_system= | n/a | - | Set in Places. | -
-
 nps:fcat  | - | - | deprecated | -
 nps:fmss_id  | - | - | deprecated | -
 nps:building_id  | - | - | deprecated | -
@@ -106,11 +105,8 @@ note= | Point_Notes | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | Official name of road. | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-
 nps:rdaltnames= | RDALTNAMES= | - | Additional values for name. | -
-
 nps:rdlabel= | RDLABEL= | - | Road label used for labeling purposes where the park or official name does not meet the need of a particular cartographic product. | -
-
 nps:rdstatus= | RDSTATUS | - | Current physical state of the road or road segment. (FS Travel Routes Data Dictionary 2009) | -
 access=yes | RDSTATUS=Existing | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 access=no | RDSTATUS=Decommissioned | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access) 
@@ -118,7 +114,6 @@ access=no | RDSTATUS=Temporarily Closed | - | - | [link](http://wiki.openstreetm
 highway=proposed, access=no | RDSTATUS=Proposed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:proposed) 
 highway=proposed, access=no | RDSTATUS=Planned | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:planned) 
 access=no | RDSTATUS=Unknown| - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access) 
-
 nps:rdclass= | RDCLASS= | - | The grouping of roads by the character of service they provide. Values are from the US Census MAF/TIGER Feature Class Codes (MTFCC) for roads. (US Census, 2009) | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
 highway=road | RDCLASS=Unknown | - | - | Default for roads lacking further context. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Droad)
 highway=primary | RDCLASS=Primary | - | - | Primary roads are generally divided, limited-access highways within the interstate highway system or under state management, and are distinguished by the presence of interchanges. These highways are accessible by ramps and may include some toll highways. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dprimary)
@@ -134,7 +129,6 @@ highway=unclassified | RDCLASS=Local | - | - | for access to or around residenti
 highway=road, 4wd_only=yes | RDCLASS=4WD | - | An unpaved dirt trail where a four-wheel drive vehicle is required. These vehicular trails are found almost exclusively in very rural areas. Minor, unpaved roads usable by ordinary cars and trucks belong in the S1400 category. | [link](http://wiki.openstreetmap.org/wiki/Tag:4wd_only%3Dyes)
 highway=service | RDCLASS=Service | - | A road that is privately maintained for service, extractive, or other purposes. These roads are often unnamed. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dservice)
 highway=road, access=private | RDCLASS=Private | - | A road within private property that is privately maintained. These roads are often unnamed. | [link](http://wiki.openstreetmap.org/wiki/Tag:access%3Dprivate)
-
 surface=asphalt | RDSURFACE=Asphalt | - | The wearing course; usually designed to resist skidding, traffic abrasion, and the disintegrating effects of weather. (FS Travel Routes Data Dictionary, 2009) | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 surface=concrete | RDSURFACE=Concrete | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 surface=paving_stones | RDSURFACE=Brick/Pavers | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
@@ -145,19 +139,13 @@ surface=ground | RDSURFACE=Native or Dirt | - | - | [link](http://wiki.openstree
 surface=unpaved | RDSURFACE=Unpaved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 surface=paved | RDSURFACE=Paved Other | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
 n/a | RDSURFACE=Unknown | n/a | - | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
-
 nps:rdmaintainer= | RDMAINTAINER= | - | The agency or party having primary (largest share) financial responsibility for maintenance. (FS Travel Routes Data Dictionary, 2009) | -
-
 oneway=yes | ONEWAY=With Digitized | - | Direction of one way roads. Use GIS software to define direction when symbolized. | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 oneway=-1 | ONEWAY=Against Digitized | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
 oneway=no | ONEWAY=NULL | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:oneway)
-
 lanes= | LANES= | - | Total number of lanes the travel way has. (US Dept. of Transportation FHWA, 2013) | [link](http://wiki.openstreetmap.org/wiki/Key:lanes)
-
 nps:routeid= | ROUTEID= | - | NPS-UNITCODE-ROUTE# This ID is a Federal Highway Administration (FHWA) identifier that was created for the Road Inventory Program (RIP). This is a unique identifier that can be used to relate to RIP data. In addition, the route # contained within this ID is related to a functional class. | -
-
 nps:rtenumber= | RTENUMBER= | - | The ID-number of a particular route in a given road network as attributed by a national, sub-national or international organization (IE. Federal, state or county). Can be used for labeling purposes using “shields”. Value must have a space between designation and number. Values will be Pipe-delimited for routes that share several numerical designations. (FGDC Transportation, 2008) | -
-
 bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
 tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 
