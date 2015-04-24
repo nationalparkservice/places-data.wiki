@@ -35,7 +35,6 @@ The schema laid out here was designed from the [Great Smoky Mountains National P
 
 ###NPS Draft Spatial Data Standards
 [NPS Roads Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/_layouts/WordViewer.aspx?id=/sites/IR/RIM/Standards%20Repository/GIS%20Standards/Transportation/DRAFT_NPS_RoadSpatialDataStandard_20150311.docx)
-
 [NPS Trails Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/EGIS/Library/Data%20Layers%20and%20Standards/Trails/2015/Park_Trails_GIS_Implementation_Standard.docx)
 
 
