@@ -179,6 +179,7 @@ Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | Common_Name | - | feature name | [link](http://wiki.openstreetmap.org/wiki/Key:name)
 building=yes | - | - | classify feature as building | [link](http://wiki.openstreetmap.org/wiki/Key:building)
+entrance=yes | Point_Type=Entrance point | - | - | -
 nps:point_type= | Point_Type= | - | - | -
 nps:polygon_type= | Polygon_Type= | - | -
 nps:is_extant= | Is_Extant= | - | - | -
