@@ -244,7 +244,7 @@ amenity=first_aid | POITYPE=First Aid Station | " | - | [link](http://wiki.opens
 leisure=fishing | POITYPE=Fishing | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dfishing)
 amenity=food_court | POITYPE=Food Service | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfood_court)
 landuse=forest | POITYPE=Forest | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:landuse%3Dforest)
-historic=archaeological_site, site_type=fortification, fortification_type=hill_fort | POITYPE=Fortification / Hill Fort | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:historic%3Darchaeological_site)
+historic=archaeological_site, site_type=fortification | POITYPE=Fortification | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:historic%3Darchaeological_site)
 highway=footway, footway=sidewalk | POITYPE=Sidewalk | " | line only | [link](http://wiki.openstreetmap.org/wiki/Tag:footway%3Dsidewalk)
 building=garage | POITYPE=Garage | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarage)
 building=garages | POITYPE=Garages | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dgarages)
