@@ -300,7 +300,7 @@ shop=general | POITYPE=Store | " | - | [link](http://wiki.openstreetmap.org/wiki
 sport=swimming | POITYPE=Swimming Area | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:sport%3Dswimming)
 amenity=telephone | POITYPE=Telephone | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtelephone)
 highway=traffic_signals | POITYPE=Traffic Signals | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtraffic_signals)
-highway=trailhead | POITYPE=Trailhead | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrailhead)
+highway=trailhead | POITYPE=Trailhead | " | standalone node coming in as "horseback riding" and the like to be tagged as highway=trailhead, horse=yes | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrailhead)
 building=train_station | POITYPE=Train Station | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dtrain_station)
 highway=turning_circle | POITYPE=Turning Circle | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dturning_circle)
 building=university | POITYPE=University Building | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Duniversity)
