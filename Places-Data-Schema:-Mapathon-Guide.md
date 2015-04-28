@@ -149,11 +149,11 @@ highway=path | (TBD) | - | Default for trails with foot access only. | [link](ht
 highway=track | (TBD) | - | Default for trails with any access besides foot access. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrack)
 nps:trlstatus= | TRLSTATUS= | - | Current physical state of being of the trail or trail segment. Set to Existing in Places. | -
 nps:trltype= | TRLTYPE= | - | A category that reflects the predominant trail surface and general mode of travel if accompanied by a trail. A fundamental trail category. Set according to trluses in Places. | -
-tracktype=grade5 | TRLCLASS=Trail Class 1 | - | The prescribed scale of development for a trail, representing its intended design and management standards. A fundamental trail category. | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-tracktype=grade4 | TRLCLASS=Trail Class 2 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-tracktype=grade3 | TRLCLASS=Trail Class 3 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-tracktype=grade2 | TRLCLASS=Trail Class 4 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-tracktype=grade1 | TRLCLASS=Trail Class 5 | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade5 | TRLCLASS=Trail Class 1: Minimally Developed | - | The prescribed scale of development for a trail, representing its intended design and management standards. A fundamental trail category. | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade4 | TRLCLASS=Trail Class 2: Moderately Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade3 | TRLCLASS=Trail Class 3: Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade2 | TRLCLASS=Trail Class 4: Highly Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
+tracktype=grade1 | TRLCLASS=Trail Class 5: Fully Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=(TBD) | TRLCLASS=Unknown | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 nps:trluses= | TRLUSES | - | Mode of travel that is actively allowed on a trail, based on its design and management. These are allowed uses unless specifically prohibited. | -
 highway=path, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | defaults to highway=path, foot=yes otherwise highway=track, foot=yes | access permission for foot traffic | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
