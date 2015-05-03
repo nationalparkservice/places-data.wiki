@@ -138,6 +138,8 @@ maxspeed= | - | - | In miles per hour. Need to append ` mph` to tag value if exp
 service=parking_aisle | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:service%3Dparking_aisle)
 highway=rest_area | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Drest_area)
 
+**Note from Nate**: I tagged administrative roads in GRTE as `access: no` because I didn't see an obvious solution to this in the table above.
+
 ###2. Trails
 
 
