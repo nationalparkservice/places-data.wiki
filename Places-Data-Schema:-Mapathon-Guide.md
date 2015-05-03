@@ -133,7 +133,7 @@ nps:rtenumber= | RTENUMBER= | - | The ID-number of a particular route in a given
 bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
 tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 barrier=gate | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:barrier%3Dgate)
-
+snowplowing=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:snowplowing)
 
 ###2. Trails
 
