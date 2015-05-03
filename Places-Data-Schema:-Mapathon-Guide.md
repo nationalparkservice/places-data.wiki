@@ -136,6 +136,7 @@ barrier=gate | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:barrier
 snowplowing=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:snowplowing)
 maxspeed= | - | - | In miles per hour. Need to append ` mph` to tag value if exporting for OpenStreetMap. | [link](http://wiki.openstreetmap.org/wiki/Key:maxspeed)
 service=parking_aisle | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:service%3Dparking_aisle)
+highway=rest_area | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Drest_area)
 
 ###2. Trails
 
