@@ -132,6 +132,7 @@ nps:routeid= | ROUTEID= | - | NPS-UNITCODE-ROUTE# This ID is a Federal Highway A
 nps:rtenumber= | RTENUMBER= | - | The ID-number of a particular route in a given road network as attributed by a national, sub-national or international organization (IE. Federal, state or county). Can be used for labeling purposes using “shields”. Value must have a space between designation and number. Values will be Pipe-delimited for routes that share several numerical designations. (FGDC Transportation, 2008) | -
 bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
 tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
+barrier=gate | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:barrier%3Dgate)
 
 
 ###2. Trails
