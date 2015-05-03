@@ -134,7 +134,7 @@ bridge=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:bridge)
 tunnel=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tunnel)
 barrier=gate | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:barrier%3Dgate)
 snowplowing=yes | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:snowplowing)
-maxspeed= | - | - | In miles per hour. Need to append ` mph` to tag value if exporting for OpenStreetMap | [link](http://wiki.openstreetmap.org/wiki/Key:maxspeed)
+maxspeed= | - | - | In miles per hour. Need to append ` mph` to tag value if exporting for OpenStreetMap. | [link](http://wiki.openstreetmap.org/wiki/Key:maxspeed)
 
 ###2. Trails
 
