@@ -205,7 +205,7 @@ nps:building_fcode= | Building_FCode= | - | - | -
 nps:featureid= | Building_ID= | - | Associated attributes can be linked using this ID (this ID is not FMSS related). Used primarily for national program data management.| -
 nps:source_id= | Geometry_ID= | - | A unique identifier for the geometry (feature). Used primarily for national program data management.| -
 nps:source_system= | n/a | - | Set in Places. | -
-
+construction_date= | n/a | - | - | -
 
 ###4. Points of interest
 
