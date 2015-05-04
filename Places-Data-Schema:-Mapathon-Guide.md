@@ -206,6 +206,7 @@ nps:featureid= | Building_ID= | - | Associated attributes can be linked using th
 nps:source_id= | Geometry_ID= | - | A unique identifier for the geometry (feature). Used primarily for national program data management.| -
 nps:source_system= | n/a | - | Set in Places. | -
 construction_date= | n/a | - | - | -
+building:levels= | n/a | - | - | -
 
 ###4. Points of interest
 
