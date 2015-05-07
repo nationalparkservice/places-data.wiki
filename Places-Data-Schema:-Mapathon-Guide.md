@@ -239,7 +239,7 @@ building=yes | POITYPE=Building | " | - | [link](http://wiki.openstreetmap.org/w
 building=construction | POITYPE=Building Under Construction | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dconstruction)
 building=bunker | POITYPE=Bunker | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dbunker)
 highway=bus_stop | POITYPE=Bus Stop / Shuttle Stop | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbus_stop)
-building=cabin | POITYPE=Cabin | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dcabin)
+building=cabin | POITYPE=Cabin or Feat_Type=Backcountry Cabin | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:building%3Dcabin)
 leisure=firepit | POITYPE=Campfire | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:leisure%3Dfirepit)
 tourism=camp_site | POITYPE=Campground | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site)
 tourism=camp_site, camp_site=pitch | POITYPE=Campsite | " | - | [link](http://wiki.openstreetmap.org/wiki/Tag:tourism%3Dcamp_site)
