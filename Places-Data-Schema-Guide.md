@@ -1,6 +1,6 @@
-#Places Data Schema: Mapathon Guide
+#Places Data Schema Guide
 
-This guide is intended to serve as a learning resource and map standard for the National Park Service Mapathon April 21-24, 2015. This is a *living document*, intended to lay the groundwork for discussion and collaboration on the formulation of a gold standard map data schema across all of NPS.
+This guide is intended to serve as a learning resource and map standard for contributing data to [Places](http://insidemaps.nps.gov/places/). It was originally created during the National Park Service Mapathon April 21-24, 2015. This is a *living document*, intended to lay the groundwork for discussion and collaboration on the formulation of a gold standard map data schema across all of NPS.
 
 The schema laid out here focuses on our **5 priority data themes:**
 
