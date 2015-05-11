@@ -38,7 +38,6 @@ The schema laid out here focuses on our **5 priority data themes:**
 
 [NPS Trails Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/EGIS/Library/Data%20Layers%20and%20Standards/Trails/2015/Park_Trails_GIS_Implementation_Standard.docx)
 
-
 ##Map Standards
 
 ###NPS Internal Tags Common to All Data Standards
@@ -57,9 +56,9 @@ nps:asset_id= | ASSETID= | - | Asset ID from FMSS database for relationship with
 nps:is_extant= | ISEXTANT= or IsExtant= | - | Is there a physical trail observable on the ground? Set to Yes in Places| -
 nps:map_method= | MAPMETHOD= or MapMethod= or Map_Method= | - | How the geospatial feature was derived. Set to Unknown in Places. | -
 source= | MAPSOURCE= | - | Source from which the feature was derived. Set in Places. | [link](http://wiki.openstreetmap.org/wiki/Key:source)
-nps:sourcescale= | SOURCESCALE= | - | The source’s scale denominator. Set in Places. | -
+nps:source_scale= | SOURCESCALE= | - | The source’s scale denominator. Set in Places. | -
 nps:source_date= | SOURCEDATE= or SourceDate= Source_Date= | - | The source's date. Set in Places. | -
-nps:xyerror= | XYERROR= | - | An estimate of the measurement error in the horizontal. Set in Places. | -
+nps:xy_error= | XYERROR= | - | An estimate of the measurement error in the horizontal. Set in Places. | -
 nps:notes= | NOTES= or Notes= | - | Notes or remarks regarding unusual or important aspects of the data. | [link](http://wiki.openstreetmap.org/wiki/Key:note)
 nps:restriction= | RESTRICTION= | - | Any usage restrictions or restricted status of the feature. Each standard will use a defined domain. Set to Unrestricted in Places. | -
 nps:distribute= | DISTRIBUTE= | - | Public or Internal Only. Feature is available for public distribution or consumption by a public facing system or service. This flag indicates whether or not this feature may be displayed to the public. This flag can be used by any automated service planning to consume and display this dataset publicly. This attribute does not necessarily coincide with the sensitivity flag in the sense that a feature could have no sensitivity restriction, but still have a value here that prevents it from being distributed. However, any feature marked as restricted should automatically have a false value here. Still, to prevent distribution of sensitive data, the appropriate query for feature accessibility to the public is: RESTRICT = "Unrestricted" AND DISTRIBUTE = "Public". Set to Public in Places.| -
