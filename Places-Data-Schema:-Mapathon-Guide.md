@@ -86,7 +86,7 @@ nps:verified | - | - | deprecated (?) | -
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | Official name of road. | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-nps:road_alt_name= | RDALTNAMES= | - | Additional values for name. | -
+nps:road_alt_names= | RDALTNAMES= | - | Additional values for name. | -
 nps:road_label= | RDLABEL= | - | Road label used for labeling purposes where the park or official name does not meet the need of a particular cartographic product. | -
 nps:road_status= | RDSTATUS | - | Current physical state of the road or road segment. (FS Travel Routes Data Dictionary 2009) | -
 access=yes | RDSTATUS=Existing | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
