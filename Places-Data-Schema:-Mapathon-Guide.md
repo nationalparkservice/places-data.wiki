@@ -146,19 +146,19 @@ highway=rest_area | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:hi
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | TRLNAME= | official_name= | Common name of trail. | [link](http://wiki.openstreetmap.org/wiki/Key:name)
-nps:trlaltnames= | TRLALTNAMES= | - | Additional values for name. | -
-nps:trlfeattype= | TRLFEATTYPE=Park Trail Centerline | - | Category or type of trail represented by the trail geometry. | -
+nps:trail_alt_names= | TRLALTNAMES= | - | Additional values for name. | -
+nps:trail_feat_type= | TRLFEATTYPE=Park Trail Centerline | - | Category or type of trail represented by the trail geometry. | -
 highway=path | (TBD) | - | Default for trails with foot access only. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dpath)
 highway=track | (TBD) | - | Default for trails with any access besides foot access. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtrack)
-nps:trlstatus= | TRLSTATUS= | - | Current physical state of being of the trail or trail segment. Set to Existing in Places. | -
-nps:trltype= | TRLTYPE= | - | A category that reflects the predominant trail surface and general mode of travel if accompanied by a trail. A fundamental trail category. Set according to trluses in Places. | -
+nps:trail_status= | TRLSTATUS= | - | Current physical state of being of the trail or trail segment. Set to Existing in Places. | -
+nps:trail_type= | TRLTYPE= | - | A category that reflects the predominant trail surface and general mode of travel if accompanied by a trail. A fundamental trail category. Set according to trluses in Places. | -
 tracktype=grade5 | TRLCLASS=Trail Class 1: Minimally Developed | - | The prescribed scale of development for a trail, representing its intended design and management standards. A fundamental trail category. | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade4 | TRLCLASS=Trail Class 2: Moderately Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade3 | TRLCLASS=Trail Class 3: Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade2 | TRLCLASS=Trail Class 4: Highly Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=grade1 | TRLCLASS=Trail Class 5: Fully Developed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
 tracktype=(TBD) | TRLCLASS=Unknown | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:tracktype)
-nps:trluses= | TRLUSES | - | Mode of travel that is actively allowed on a trail, based on its design and management. These are allowed uses unless specifically prohibited. | -
+nps:trail_uses= | TRLUSES | - | Mode of travel that is actively allowed on a trail, based on its design and management. These are allowed uses unless specifically prohibited. | -
 highway=path, foot=yes | TRLUSES=Hiker/Pedestrian or TRLUSE_FOOT=Yes | defaults to highway=path, foot=yes otherwise highway=track, foot=yes | access permission for foot traffic | [link](http://wiki.openstreetmap.org/wiki/Key:foot)
 highway=track, horse=yes | TRLUSES=Pack and Saddle or TRLUSE_HORSE=Yes | - | access permission for equestrians (people riding horses) on highways/tracks/footpaths | [link](http://wiki.openstreetmap.org/wiki/Key:horse)
 highway=track, bicycle=yes | TRLUSES=Bicycle or TRLUSE_BICYCLE=Yes | - | access restrictions for bicycles | [link](http://wiki.openstreetmap.org/wiki/Key:bicycle)
@@ -175,7 +175,6 @@ canoe=yes | TRLUSES=Non-Motorized Watercraft or TRLUSE_CANOE=Yes | - | - | [link
 highway=footway, footway=sidewalk | TRLFEATTYPE=Sidewalk Centerline | - | - | -
 
 ###3. Buildings
-
 
 The default building tag is `building=yes`.
 
