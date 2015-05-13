@@ -69,7 +69,6 @@ nps:edit_user= | EDITUSER= | - | User who last edited the feature. Set in Places
 nps:feature_id= | FEATUREID= or FeatureID= | - | Associated attributes can be linked using this ID (this ID is not FMSS related). Used primarily for national program data management.| -
 nps:geometry_id= | GEOMETRYID= or Geometry_ID | - | A unique identifier for the geometry (feature). Used primarily for national program data management.| -
 nps:source_system= | n/a | - | Set in Places. | -
-nps:f_category=  | FCategory= | - | ? | -
 nps:fmssid=  | FMSSID= or FMSS_ID= | - | ? | -
 nps:building_id= | Building_ID | - | ? | -
 nps:verified= | - | - | ? | -
