@@ -4,11 +4,11 @@ This guide is intended to serve as a learning resource and map standard for cont
 
 The schema laid out here focuses on our **5 priority data themes:**
 
-1. [Roads](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#1-roads)
-2. [Trails](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#2-trails)
-3. [Buildings](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#3-buildings)
-4. [Points of Interest (POI)](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#4-points-of-interest)
-5. [Parking Lots](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema:-Mapathon-Guide#5-parking-lots)
+1. [Roads](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema-Guide#1-roads)
+2. [Trails](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema-Guide#2-trails)
+3. [Buildings](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema-Guide#3-buildings)
+4. [Points of Interest (POI)](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema-Guide#4-points-of-interest)
+5. [Parking Lots](https://github.com/nationalparkservice/places-data/wiki/Places-Data-Schema-Guide#5-parking-lots)
 
 **Questions for us to consider:**
 - What features are missing from the map?
