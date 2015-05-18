@@ -34,7 +34,7 @@ The schema laid out here focuses on our **5 priority data themes:**
 [iD guide via learnOSM](http://learnosm.org/en/editing/id-editor/)
 
 ###NPS Draft Spatial Data Standards
-[NPS Roads Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/_layouts/WordViewer.aspx?id=/sites/IR/RIM/Standards%20Repository/GIS%20Standards/Transportation/DRAFT_NPS_RoadSpatialDataStandard_20150311.docx)
+[NPS Roads Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/_layouts/WordViewer.aspx?id=/sites/IR/RIM/Standards%20Repository/GIS%20Standards/Transportation/DRAFT_NPS_RoadSpatialDataStandard_20150311.docx)  
 [NPS Trails Spatial Data Standard DRAFT](http://share.inside.nps.gov/sites/IR/RIM/EGIS/Library/Data%20Layers%20and%20Standards/Trails/2015/Park_Trails_GIS_Implementation_Standard.docx)
 
 ##Map Standards
