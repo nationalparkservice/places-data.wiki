@@ -91,7 +91,7 @@ nps:last_edited= | last_edite= | - | ? | -
 *Note:* Roads coming in from GIS as `RDCLASS=Local` map to Places as `highway=unclassified`. Roads created in Places as `highway=tertiary` or `highway=residential` or `highway=trunk` map to GIS as `RDCLASS=Local` but nothing maps from GIS to Places as `highway=tertiary` or `highway=residential` or `highway=trunk`.
 
 *Note:* Road links coming in from Places as `highway=x_link` map to GIS with the Tag associated below. Nothing from GIS maps to Places as `highway=x_link`.
-
+ 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
 name= | RDNAME= | official_name= | Official name of road. | [link](http://wiki.openstreetmap.org/wiki/Key:name)
@@ -101,8 +101,8 @@ nps:road_status= | RDSTATUS | - | Current physical state of the road or road seg
 access=yes | RDSTATUS=Existing | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access)
 access=no | RDSTATUS=Decommissioned | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access) 
 access=no | RDSTATUS=Temporarily Closed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access) 
-highway=proposed, access=no | RDSTATUS=Proposed | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:proposed) 
-highway=proposed, access=no | RDSTATUS=Planned | - | - | [link](http://wiki.openstreetmap.org/wiki/Key:planned) 
+highway=proposed, access=no | RDSTATUS=Proposed | - | RDCLASS will be ignored | [link](http://wiki.openstreetmap.org/wiki/Key:proposed) 
+highway=proposed, access=no | RDSTATUS=Planned | - | RDCLASS will be ignored | [link](http://wiki.openstreetmap.org/wiki/Key:planned) 
 access=no | RDSTATUS=Unknown| - | - | [link](http://wiki.openstreetmap.org/wiki/Key:access) 
 nps:road_class= | RDCLASS= | - | The grouping of roads by the character of service they provide. Values are from the US Census MAF/TIGER Feature Class Codes (MTFCC) for roads. (US Census, 2009) | [link](http://wiki.openstreetmap.org/wiki/Key:highway)
 highway=road | RDCLASS=Unknown | - | Default for roads lacking further context. | [link](http://wiki.openstreetmap.org/wiki/Tag:highway%3Droad)
