@@ -68,23 +68,6 @@ nps:edit_user= | EDITUSER= | - | User who last edited the feature. Set in Places
 nps:feature_id= | FEATUREID= or FeatureID= | - | Associated attributes can be linked using this ID (this ID is not FMSS related). Used primarily for national program data management.| -
 nps:geometry_id= | GEOMETRYID= or Geometry_ID | - | A unique identifier for the geometry (feature). Used primarily for national program data management.| -
 nps:source_system= | n/a | - | Set in Places. | -
-nps:fmssid=  | FMSSID= or FMSS_ID= | - | ? | -
-nps:building_id= | Building_ID | - | ? | -
-nps:verified= | - | - | ? | -
-nps:attribute_c= | AttributeC= | - | Attribute comment? | -
-nps:condition= | Condition= | - | ? | -
-nps:global_id= | GlobalID= | - | ? | -
-nps:id= | Id= | - | ? | -
-nps:ownership= | Ownership= | - | ? | -
-nps:ripid= | RIPID= | - | Road Inventory Program (RIP) ID | -
-nps:shape_area= | SHAPE_Area= | - | ? | -
-nps:shape_length= | SHAPE_Leng= or Shape_Leng | - | ? | -
-nps:spatial_con= | SpatialCon= | - | ? | -
-nps:surface= | Surface= | surface= | Should be coming in as RDSURFACE= according to official GIS standard. Surface= is unique exception to be mapped to nps:surface for now. | [link](http://wiki.openstreetmap.org/wiki/Key:surface)
-nps:vertices= | Vertices= | - | ? | -
-nps:feature= | feature= | - | ? | -
-nps:last_edit_date= | last_edi_1= | - | ? | -
-nps:last_edited= | last_edite= | - | ? | -
 
 ###1. Roads
 
@@ -148,9 +131,7 @@ highway=rest_area | - | - | - | [link](http://wiki.openstreetmap.org/wiki/Tag:hi
 
 ###2. Trails
 
-
 *Note:* We need to determine what GIS Tag will be mapped to `highway=track` in Places. Nothing will be mapped from GIS to Places as `highway=track`.
-
 
 Places Tag | GIS Tag | OSM Tag | Description | OSM Wiki
 ---------- | ------- | --------| ------------| --------
