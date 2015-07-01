@@ -1,2 +1,2 @@
-[[Places Data Schema Guide]]
-[[data]]
+[[Places Data Schema Guide]]  
+[[data seeding procedure]]
