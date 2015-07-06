@@ -10,7 +10,7 @@ Data from Places is public-facing, fed directly into both [Park Tiles](http://ww
 
 The Places database is constantly improving as National Park Service employees, partners, and volunteers contribute to the map. It currently contains points of interest, buildings, roads, trails, and parking lots, which were initially seeded from existing National Park Service GIS datasets.
 
-By contributing data to Places you are ensuring the public availability of the most accurate and complete National Park Service map. Whether feeding into the visitor-facing interactive map on NPS.gov, driving a road status app, or providing a simple data overlay in [Builder](insidemaps.nps.gov/builder), accurate Places data is key to any Park's mapping success.
+By contributing data to Places you are ensuring the public availability of the most accurate and complete National Park Service map. Whether feeding into a visitor-facing interactive park map on NPS.gov, driving a road status app, or providing a simple data overlay in [Builder](insidemaps.nps.gov/builder), accurate Places data is key to any Park's mapping success.
 
 ### Webinar details
 
