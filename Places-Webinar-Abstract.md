@@ -8,7 +8,7 @@ Places is an internal data collection system for the National Park Service's "co
 
 Data from Places is public-facing, fed directly into both [Park Tiles](http://www.nps.gov/npmap/tools/park-tiles/) and the larger National Park Service structured data initiative, which will be used to drive [NPS.gov](http://www.nps.gov/) and a publicly-available application programming interface starting in January of 2016.
 
-The Places database is constantly improving as National Park Service employees, partners, and volunteers contribute to the map. It currently contains points of interest, buildings, roads, trails, and parking lots, which were initially seeded from existing park, region, and program-level GIS datasets.
+The Places database is constantly improving as National Park Service employees, partners, and volunteers contribute to the map. It currently contains points of interest, buildings, roads, trails, and parking lots, which were initially seeded from existing National Park Service GIS datasets.
 
 By contributing data to the map, you are ensuring the public availability of the most accurate and complete National Park Service map. Whether feeding into the visitor-facing park map on NPS.gov, driving the 
 
