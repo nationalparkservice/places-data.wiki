@@ -1,4 +1,4 @@
-# Places: Geospatial Data Collection for the National Park Service
+# Places: Map Data Collection for the National Park Service
 
 As part of the Centennial initiative, the [NPMap](http://www.nps.gov/npmap) team recently released a [service-wide data call]() requesting park, region, and program-level GIS datasets in an effort to seed [Places](http://insidemaps.nps.gov/places/) with the most complete National Park Service data available. As a follow-up to the data call, NPMap is kicking off its data seeding efforts with a webinar providing a walkthrough of the [Places Editor](http://insidemaps.nps.gov/places/view) interface along with a simple tutorial on how to add data to the map and opening it up to any questions the audience may have.
 
