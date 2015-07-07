@@ -1,10 +1,12 @@
 # Data Seeding Procedure
+This document covers both the administrative tasks that will help us keep track of our progress and our data providers informed of the process, and the technical aspects of loading GIS data into Places.
 
+
+## Tracking Progress and Communication
 We'll be using our email accounts, Github, and spreadsheets stored in Google Drive to complete this procedure. The goal is to seed data NPS staff send to us in a timely fashion, and keep track of everything we're receiving and adding to Places.
 
 Emails with data should come into the npmap@nps.gov inbox. If data contributors follow the instructions outlined in the Data Call support page, emails should arrive with the subject line, "NPMap Data Call Submission". This won't always be the case though.
 
-## Tracking Progress and Communication
 1. Email comes in
 2. Add a row to our internal tracking spreadsheet, [Data Seed Tracking](https://docs.google.com/a/doi.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit?usp=sharing); as this isn't public-facing, you can add the contributor's contact info here
 3. Create an issue on the places-data Github repository, label it "data-seed-request", and add a link to this issue in the Data Seed Tracking spreadsheet
@@ -15,23 +17,11 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 8. Update Data Seed Tracking and the [Places Data Sources](https://docs.google.com/a/doi.gov/spreadsheets/d/1dXwwszQbF1hBOJZ2BCH37LAGY-VgpO8vOBN2XzQc6EQ/edit?usp=sharing) spreadsheet
 
 ## Seeding Procedure and Best Practices
-The goal in this step in the process is to get large amounts of data into Places that are at least minimally compliant with our established tagging schema. For an introduction on how to set up and use JOSM, see this.
-
-Minimum tagging requirements:
-- All features: `name` tag specified.
-- Trails: tagged `highway:path`
-- Roads: tagged `highway:unclassified`
-- Parking lots: tagged `amenity:parking`
-- Buildings: tagged `building:yes`
-- Points of interest use a combination of amenity, tourism, and other tags 
-
-Things to avoid: 
-- Uploading data with tags that are not part of our accepted list of tags, ex. `Shape_Leng`. See this.
-- NPS-specific tags that not are tagged with the prefix `nps:`.
+The goal in this step in the process is to get large amounts of data into Places that are at least minimally compliant with our established tagging schema. I use QGIS, JOSM, and Places Editor to complete this process. For an introduction on how to set up and use JOSM, see this.
 
 1. Download data to local drive
 2. Open in QGIS and review the following:
-  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic Coordinate Systems (WGS 84, NAD 83) will not work. Strangely, Web Mercator can also cause problems. Trial an error might be required to find a suitable Projected Coordinate System.
+  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic Coordinate Systems (WGS 84, NAD 83) will not work. Strangely, Web Mercator can also cause problems. Trial an error might be required to find a suitable Projected Coordinate System. One that has consistently worked for me is __.
   - Data format: JOSM can load shapefiles but not geodatabases; save feature classes of interest as shapefiles, with an appropriate projection (see above).
   - Attributes: which can be converted to tags to fit our standard, which can safely be discarded? Can you identify the primary key the provider specified in the email?
   - Some operations, like deleting unnecessary features outside of park boundaries, may be easier to complete inside QGIS. It depends on your preference.
@@ -42,7 +32,7 @@ Things to avoid:
 1. Save data set(s) as shapefile(s) with an appropriate projection applied.
 2. Open data set(s) in JOSM.
 3. Turn on imagery and verify features are in their proper locations (refer back to your QGIS document, using imagery from OpenLayers as necessary). 
-4. Update tags according to standards established in NPS_Places_presets and nps: tags (see Update Tags section).
+4. Update tags according to standards established in NPS_Places_presets and nps: tags (see Updating Tags section).
 5. Under the Validation Results tab, select Validate. Correct errors, and attend to warnings as time permits. 
 6. Optionally, you can save your edits locally by right-clicking the layer and selecting Save As. JOSM will save your work as a .osm file, which can be opened in JOSM later.
 7. Upload to Places.
@@ -62,8 +52,22 @@ Follow the procedure below to seed data in an area where similar data already ex
 3. Turn on imagery and verify features are in their proper locations (refer back to your QGIS document, using imagery from OpenLayers as necessary). 
 4. Click the Download Map Data button (green down arrow). Select Download as a new layer.  
 This new layer will contain the existing data that you will either replace or add to using data loaded from the new shapefile-based layer.
-5. Update tags in the shapefile-based layer according to standards established in NPS_Places_presets and nps: tags (see Update Tags section).
+5. Update tags in the shapefile-based layer according to standards established in NPS_Places_presets and nps: tags (see Updating Tags section).
 6. Toggle between the existing data layer and shapefile-based layer. 
   - Determine which features can be added from the shapefile-based layer to the existing layer without creating duplicate features.
   - Where the shapefile-based layer introduces duplicate features, determine if the existing feature should be maintained or replaced with the shapefile-based feature. This, in a nutshell, is manual conflation. An old uploaded feature that has not been updated by a Places Editor user is a good candidate to be replaced by more precise GIS data in the shapefile-based layer. Conversely, a well-traced feature in Places Editor should not be replaced by a less precise feature from the shapefile. You can call up editor information on individual features in Places Editor by selecting the feature and clicking "View in Places". 
   - In some cases, the attribute data in the shapefile-based feature will be superior to the existing data, but the geometry of the existing feature in Places will be superior to to the shapefile-based feature. One option is to edit the tags in the existing feature to match the shapefile-based feature, but there is no automated way to do this.
+
+### Updating Tags
+
+Minimum tagging requirements:
+- All features: `name` tag specified.
+- Trails: tagged `highway:path`
+- Roads: tagged `highway:unclassified`
+- Parking lots: tagged `amenity:parking`
+- Buildings: tagged `building:yes`
+- Points of interest use a combination of amenity, tourism, and other tags 
+
+Things to avoid: 
+- Uploading data with tags that are not part of our accepted list of tags, ex. `Shape_Leng`. See this.
+- NPS-specific tags that not are tagged with the prefix `nps:`.
