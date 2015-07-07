@@ -21,7 +21,7 @@ The goal in this step in the process is to get large amounts of data into Places
 
 1. Download data to local drive
 2. Open in QGIS and review the following:
-  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic Coordinate Systems (WGS 84, NAD 83) will not work. Strangely, Web Mercator can also cause problems. Trial an error might be required to find a suitable Projected Coordinate System. One that has consistently worked for me is __.
+  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic Coordinate Systems (WGS 84, NAD 83) will not work. Strangely, Web Mercator can also cause problems. Trial an error might be required to find a suitable Projected Coordinate System. One that has consistently worked for me is USA_Contiguous_Albers_Equal_Area_Conic, EPSG 102003.
   - Data format: JOSM can load shapefiles but not geodatabases; save feature classes of interest as shapefiles, with an appropriate projection (see above).
   - Attributes: which can be converted to tags to fit our standard, which can safely be discarded? Can you identify the primary key the provider specified in the email?
   - Some operations, like deleting unnecessary features outside of park boundaries, may be easier to complete inside QGIS. It depends on your preference.
