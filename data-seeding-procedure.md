@@ -61,10 +61,10 @@ This new layer will contain the existing data that you will either replace or ad
 ### Updating Tags
 
 Minimum tagging requirements, all features:
-- Source system: typically the name of the geodatabase or shapefile the data is derived. Capture using the nps:source_system tag. Example: `NPS Buildings`
-- Source system primary key: the name of the contributor's primary key/unique id. Capture using the nps:source_system_key. Example: `OBJECTID`
-- Source system primary key value: if the primary key is GeometryID, capture using nps:geometry_id; otherwise capture using nps:source_system_key_value.
-- Name: capture using the `name`.
+- Source system: typically the name of the geodatabase or shapefile the data is derived. Capture using the `nps:source_system` tag. Example: `NPS Buildings`
+- Source system primary key: the name of the contributor's primary key/unique id. Capture using the `nps:source_system_key`. Example: `OBJECTID`
+- Source system primary key value: if the primary key is GeometryID, capture using `nps:geometry_id`; otherwise capture using `nps:source_system_key_value`.
+- Name: capture using the `name` tag.
 
 Minimum tagging requirements for specific geometry/feature types:
 - Trails: tagged `highway:path`
