@@ -60,14 +60,21 @@ This new layer will contain the existing data that you will either replace or ad
 
 ### Updating Tags
 
-Minimum tagging requirements:
-- All features: `name` tag specified.
+Minimum tagging requirements, all features:
+- Source system: typically the name of the geodatabase or shapefile the data is derived. Capture using the nps:source_system tag. Example: `NPS Buildings`
+- Source system primary key: the name of the contributor's primary key/unique id. Capture using the nps:source_system_key. Example: `OBJECTID`
+- Source system primary key value: if the primary key is GeometryID, capture using nps:geometry_id; otherwise capture using nps:source_system_key_value.
+- Name: capture using the `name`.
+
+Minimum tagging requirements for specific geometry/feature types:
 - Trails: tagged `highway:path`
 - Roads: tagged `highway:unclassified`
 - Parking lots: tagged `amenity:parking`
 - Buildings: tagged `building:yes`
-- Points of interest use a combination of amenity, tourism, and other tags 
+- Points of interest use a combination of amenity, tourism, and other tags.
 
 Things to avoid: 
-- Uploading data with tags that are not part of our accepted list of tags, ex. `Shape_Leng`. See this.
+- Uploading data with tags that are not part of our accepted list of tags, ex. `Shape_Leng`. See this (will link to a clean nps:tags resource that Chad is considering developing).
 - NPS-specific tags that not are tagged with the prefix `nps:`.
+- Roads tagged `highway:road`
+(incomplete list in progress)
