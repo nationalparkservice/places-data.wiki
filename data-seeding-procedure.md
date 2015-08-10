@@ -17,7 +17,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 8. Update Data Seed Tracking and the [Places Data Sources](https://docs.google.com/a/doi.gov/spreadsheets/d/1dXwwszQbF1hBOJZ2BCH37LAGY-VgpO8vOBN2XzQc6EQ/edit?usp=sharing) spreadsheet
 
 ## Seeding Procedure and Best Practices
-The goal in this step in the process is to get large amounts of data into Places that are at least minimally compliant with our established tagging schema. I use QGIS, JOSM, and Places Editor to complete this process. For an introduction on how to set up and use JOSM, see this.
+The goal in this step in the process is to get large amounts of data into Places that are at least minimally compliant with our established tagging schema. I use QGIS, JOSM, and Places Editor to complete this process. For an introduction on how to set up and use JOSM, see [this.](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM)
 
 1. Download data to local drive
 2. Open in QGIS and review the following:
