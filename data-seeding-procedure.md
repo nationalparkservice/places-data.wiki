@@ -1,9 +1,11 @@
+<!--
 ---
 layout: support
 section: places
 title: Seeding Data in Places
 level: advanced
 ---
+-->
 
 **Under construction**
 
@@ -18,7 +20,7 @@ This document covers both administrative tasks and technical procedures. The adm
   3. [Partial conflation](#partial-conflation)
   4. [Places capture](#places-capture)
   5. [Full conflation](#full-conflation)
-  6. [Spatial join procedure](#spatial-join)
+  6. [Spatial join procedure](#spatial-join-procedure)
   7. [Updating tags](#updating-tags)
 5. [Wrap up](#wrap-up)
 
@@ -83,8 +85,8 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 
 1. In JOSM, open the shapefile created above (File -> Open / Cmd+O on a Mac)
 2. Turn on imagery and verify features are in their proper locations (refer back to your QGIS view, using imagery from OpenLayers as necessary). If features are really off, you'll need to go back and save shapefiles using a different projection.
-3. Download data from Places *as a new layer.* The extent of the features downloaded will be based on the new data you opened in the previous step.
-4. Does Places have existing data of any kind in the area covered by the new data?
+3. Download data from Places *as a new layer.* The extent of the features downloaded will be based on the new data you opened in the previous step. This new layer will contain the existing data that you will either replace or add to using data from the new shapefile-based layer.
+4. Toggle between the existing data layer and shapefile-based layer. Does Places have existing data of any kind in the area covered by the new data?
   - No: You may proceed without conflating data; see [Direct upload without conflation.](#direct-upload)
   - Yes: We'll need to integrate new and existing datasets, continue...
 5. Does Places have existing data for the particular theme (trails, points of interest, ect.) in the new dataset?
@@ -92,8 +94,8 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
     - When combining roads and trails, create proper topological relationships between new and existing data; see [Partial conflation.](#partial-conflation)
     - For points of interest, parking lots, and buildings, topology is less important at this stage; see [Direct upload without conflation.](#direct-upload)
   - Yes: New data will need to be conflated with existing data. Assess both new and existing data for suitability based on:
-    - Geometry: are the features well-traced without being overly precise, resulting in efficient and geographically accurate data?
-    - Attributes: Do the data carry useful descriptive information, including unique ids and attributes that can be mapped to tags in the Places schema?
+    - **Geometry:** are the features well-traced without being overly precise, resulting in efficient and geographically accurate data? An old uploaded feature that has not been updated by a Places Editor user is a good candidate to be replaced by more precise GIS data in the shapefile-based layer. Conversely, a well-traced feature in Places Editor should not be replaced by a less precise feature from the shapefile. You can call up user/edit history and related information on individual features in Places Editor by selecting the feature and clicking "View in Places" (found in the lower left-hand section of the interface).
+    - **Attributes:** Do the data carry useful descriptive information, including unique ids and attributes that can be mapped to tags in the Places schema?
 5. Based on the criteria above, is the new dataset an improvement over the existing data?
   - No: Notify contributor that we cannot accept submitted data in its current form. This will seldom occur, but could be more prevalent in the future as Places data matures.
   - Yes: continue...
@@ -198,25 +200,10 @@ Options:
 10. Navigate to the area in Places Editor and review upload for quality. (You may need to reload the page.)
 11. If you're satisfied with the outcome, proceed to [Wrap up.](#wrap-up)
 
-<!--
-### Manual Conflation
-Follow the procedure below to seed data in an area where similar data already exists. (For example, seeding new trails data where some trails data already exist.)
-
-1. Save data set(s) as shapefile(s) with an appropriate projection applied.
-2. Open data set(s) in JOSM.
-3. Turn on imagery and verify features are in their proper locations (refer back to your QGIS document, using imagery from OpenLayers as necessary).
-4. Click the Download Map Data button (green down arrow). Select "Download as a new layer."  
-This new layer will contain the existing data that you will either replace or add to using data loaded from the new shapefile-based layer.
-5. Update tags in the shapefile-based layer according to standards established in NPS_Places_presets and nps: tags spreadsheets (see Updating Tags section).
--->
-6. Toggle between the existing data layer and shapefile-based layer.
-  - Determine which features can be added from the shapefile-based layer to the existing layer without creating duplicate features.
-  - Where the shapefile-based layer introduces duplicate features, determine if the existing feature should be maintained or replaced with the shapefile-based feature. This, in a nutshell, is manual conflation. An old uploaded feature that has not been updated by a Places Editor user is a good candidate to be replaced by more precise GIS data in the shapefile-based layer. Conversely, a well-traced feature in Places Editor should not be replaced by a less precise feature from the shapefile. You can call up user/edit history and related information on individual features in Places Editor by selecting the feature and clicking "View in Places" (found in the lower left-hand section of the interface).
-  - In some cases, the attribute data in the shapefile-based feature will be superior to the existing data, but the geometry of the existing feature in Places will be superior to to the shapefile-based feature. One option is to edit the tags in the existing feature to match the shapefile-based feature, but there is no automated way to do this. I've developed a workflow for performing a spatial join in QGIS to transfer tags from one dataset to another; if interested speak to me (Jake).
-
-
 <h3 id="spatial-join">Spatial join procedure</h3>
+
 *Below is a diagram outlining the steps in this procedure. This is the most labor-intensive conflation procedure designed to apply existing tags to new features.*
+
 <img src="https://raw.githubusercontent.com/jakecoolidge/working-images/master/spatial-join-procedure-diagram.png" alt="Spatial join procedure diagram">
 
 
@@ -227,6 +214,7 @@ This new layer will contain the existing data that you will either replace or ad
 - Source system primary key: the name of the contributor's primary key/unique id. Capture using the `nps:source_system_key`. Example: `OBJECTID`
 - Source system primary key value: if the primary key is GeometryID, capture using `nps:geometry_id`; otherwise capture using `nps:source_system_key_value`.
 - Name: capture using the `name` tag.
+- Unit code: capture using `nps:unit_code` and use lowercase. Example: `goga`
 
 ####Minimum tagging requirements for specific geometry/feature types
 **More specificity is always welcome if the source attributes can support it.**
@@ -242,7 +230,7 @@ This new layer will contain the existing data that you will either replace or ad
   - Open an issue on the Places Data repository to request adding the tag to the standard.
 
 ####Things to avoid
-- Uploading data with tags that are not part of our accepted list of tags, ex. `Shape_Leng`. See this (will link to a clean nps:tags resource that Chad is considering developing).
+- Uploading data with tags specific to source GIS datasets that are not part of our accepted list of tags, ex. `Shape_Leng`. See this (will link to a comprehensive tag list/resource that we've discussed developing).
 - NPS-specific tags that not are tagged with the prefix `nps:`.
 - Roads tagged `highway:road`
 
