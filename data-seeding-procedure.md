@@ -24,7 +24,7 @@ This document covers both administrative tasks and technical procedures. The adm
   7. [Updating tags](#updating-tags)
 5. [Wrap up](#wrap-up)
 
-<h2 id="get-ready-tools">Get ready: tools you'll be using</h2>
+<a name="get-ready-tools"></a><h2 id="get-ready-tools">Get ready: tools you'll be using</h2>
 
 - An [overview of Places](http://www.nps.gov/npmap/tools/places) and the [data call](http://insidemaps.nps.gov/places/data-call/)
 - Familiarize yourself with Places data geometry and tagging standards/best practices. You'll be making potentially big updates to Places, so this is important.
@@ -52,7 +52,7 @@ This document covers both administrative tasks and technical procedures. The adm
   - [Places Preset tags]()
   - [nps: tags]()
 
-<h2 id="data-received">Data received: initiate tracking and communication</h2>
+<a name="data-received"></a><h2 id="data-received">Data received: initiate tracking and communication</h2>
 
 We'll be using our email accounts, Github, and spreadsheets stored in Google Drive to complete this procedure. The goal is to seed data sent to us by NPS staff in a timely fashion, and keep track of everything we're receiving and adding to Places.
 
@@ -79,7 +79,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 4. **Convert data format.**
   - With [the appropriate plugin](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM#2-open-josm-and-install-plugins-for-reading-shapefiles-into-josm) installed, JOSM can load shapefiles but not geodatabases; **save** other formats (geodatabase feature classes, ect.) as shapefiles, with an appropriate projection (see above).
 
-<h2 id="#working-with-josm">Work with the data in JOSM</h2>
+<h2 id="working-with-josm">Work with the data in JOSM</h2>
 
 <h3 id="determine-conflation"> Determine to what extent you'll need to conflate new and existing data</h3>
 
