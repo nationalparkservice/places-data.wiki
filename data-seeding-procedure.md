@@ -102,7 +102,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
   - Yes: We will replace the existing data with the new data; proceed to next step.
 7. Will we lose important tags in Places by replacing the existing data with the new data? For example, the new dataset provides superior building geometries but little attribute information, and the existing buildings in Places have crucial primary key values associated with them.
   - No: See [Full conflation](#full-conflation)
-  - Yes: Follow the [spatial join procedure.](#spatial-join)
+  - Yes: Follow the [spatial join procedure.](#spatial-join-procedure)
 
 <h3 id="direct-upload">Direct upload without conflation</h3>
 
