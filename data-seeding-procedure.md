@@ -66,7 +66,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 3. Add a row to our internal tracking spreadsheet, [Data Seed Tracking](https://docs.google.com/a/doi.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit?usp=sharing); as this isn't public-facing, you can add the contributor's contact info here
 4. Place a copy of the data in the [Places Data Dump](https://drive.google.com/open?id=0B9Ygi7kxEFrBfmUzU2NBdHhVUnFtdlpPdzE3dFB5MHVRTktURUhkc3k3U1BmSlRaa0lTb2s) directory in our Google Drive.
 
-<h2 id="review-data-in-qgis">Review and prepare data in QGIS</h2>
+<a name="review-data-in-qgis"></a><h2 id="review-data-in-qgis">Review and prepare data in QGIS</h2>
 
 1. Download data to local drive
 2. Open in QGIS
@@ -79,9 +79,9 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 4. **Convert data format.**
   - With [the appropriate plugin](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM#2-open-josm-and-install-plugins-for-reading-shapefiles-into-josm) installed, JOSM can load shapefiles but not geodatabases; **save** other formats (geodatabase feature classes, ect.) as shapefiles, with an appropriate projection (see above).
 
-<h2 id="working-with-josm">Work with the data in JOSM</h2>
+<a name="working-with-josm"></a><h2 id="working-with-josm">Work with the data in JOSM</h2>
 
-<h3 id="determine-conflation"> Determine to what extent you'll need to conflate new and existing data</h3>
+<a name="determine-conflation"></a><h3 id="determine-conflation"> Determine to what extent you'll need to conflate new and existing data</h3>
 
 1. In JOSM, open the shapefile created above (File -> Open / Cmd+O on a Mac)
 2. Turn on imagery and verify features are in their proper locations (refer back to your QGIS view, using imagery from OpenLayers as necessary). If features are really off, you'll need to go back and save shapefiles using a different projection.
@@ -106,7 +106,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
   - No: See [Full conflation](#full-conflation)
   - Yes: Follow the [spatial join procedure.](#spatial-join-procedure)
 
-<h3 id="direct-upload">Direct upload without conflation</h3>
+<a name="direct-upload"></a><h3 id="direct-upload">Direct upload without conflation</h3>
 
 1. Continue to prepare the data in its own layer. (If you want to save your edits as you progress, you can save it on your local drive as a .osm file)
 2. Update tags according to standards established in NPS_Places_presets and nps: tags spreadsheets (see [Updating Tags](#updating-tags) section).
@@ -130,7 +130,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 9. Navigate to the area in Places Editor and review upload for quality. (You may need to reload the page.)
 10. If you're satisfied with the outcome, proceed to [Wrap up.](#wrap-up)
 
-<h3 id="partial-conflation">Partial conflation</h3>
+<a name="partial-conflation"></a><h3 id="partial-conflation">Partial conflation</h3>
 
 *Follow this procedure when adding new roads to an area with existing trails, or vice-versa.*
 
@@ -161,14 +161,14 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 9. Navigate to the area in Places Editor and review upload for quality. (You may need to reload the page.)
 10. If you're satisfied with the outcome, proceed to [Wrap up.](#wrap-up)
 
-<h3 id="places-capture">Places capture</h3>
+<a name="places-capture"></a><h3 id="places-capture">Places capture</h3>
 Copying them from the existing data and pasting them into the new data layer is one way to handle this. With these features captured, we can replace existing data with the new data; proceed to next step. Can you really do this manually?
 **What if the contributor intends for those features to be deleted? (Purposeful vs. errant omission.)**
 Options:
 - Ask the contributor if these should be captured or deleted.
 - The other option is to perform partial capture and have the contributor inform us that those features need to be deleted.
 
-<h3 id="full-conflation">Full conflation</h3>
+<a name="full-conflation"></a><h3 id="full-conflation">Full conflation</h3>
 
 *Follow this procedure when replacing existing data (for example, trails) with new data of the same kind.*
 
