@@ -18,10 +18,9 @@ This document covers both administrative tasks and technical procedures. The adm
   1. [Determining to what extent you'll need to conflate new and existing data](#determine-conflation)
   2. [Direct upload without conflation](#direct-upload)
   3. [Partial conflation](#partial-conflation)
-  4. [Places capture](#places-capture)
-  5. [Full conflation](#full-conflation)
-  6. [Spatial join procedure](#spatial-join-procedure)
-  7. [Updating tags](#updating-tags)
+  4. [Full conflation](#full-conflation)
+  5. [Spatial join procedure](#spatial-join-procedure)
+  6. [Updating tags](#updating-tags)
 5. [Wrap up](#wrap-up)
 
 <a name="get-ready-tools"></a><h2 id="get-ready-tools">Get ready: tools you'll be using</h2>
@@ -96,12 +95,9 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
   - Yes: New data will need to be conflated with existing data. Assess both new and existing data for suitability based on:
     - **Geometry:** are the features well-traced without being overly precise, resulting in efficient and geographically accurate data? An old uploaded feature that has not been updated by a Places Editor user is a good candidate to be replaced by more precise GIS data in the shapefile-based layer. Conversely, a well-traced feature in Places Editor should not be replaced by a less precise feature from the shapefile. You can call up user/edit history and related information on individual features in Places Editor by selecting the feature and clicking "View in Places" (found in the lower left-hand section of the interface).
     - **Attributes:** Do the data carry useful descriptive information, including unique ids and attributes that can be mapped to tags in the Places schema?
-5. Based on the criteria above, is the new dataset an improvement over the existing data?
+6. Based on the criteria above, is the new dataset an improvement over the existing data?
   - No: Notify contributor that we cannot accept submitted data in its current form. This will seldom occur, but could be more prevalent in the future as Places data matures.
   - Yes: continue...
-6. Does the new data replace every feature in the existing dataset?
-  - No: identify and maintain those features in Places that will not be replaced by a corresponding feature in the new data see [this](#places-capture);
-  - Yes: We will replace the existing data with the new data; proceed to next step.
 7. Will we lose important tags in Places by replacing the existing data with the new data? For example, the new dataset provides superior building geometries but little attribute information, and the existing buildings in Places have crucial primary key values associated with them.
   - No: See [Full conflation](#full-conflation)
   - Yes: Follow the [spatial join procedure.](#spatial-join-procedure)
@@ -160,13 +156,6 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
   6. Click Upload Changes.
 9. Navigate to the area in Places Editor and review upload for quality. (You may need to reload the page.)
 10. If you're satisfied with the outcome, proceed to [Wrap up.](#wrap-up)
-
-<a name="places-capture"></a><h3 id="places-capture">Places capture</h3>
-Copying them from the existing data and pasting them into the new data layer is one way to handle this. With these features captured, we can replace existing data with the new data; proceed to next step. Can you really do this manually?
-**What if the contributor intends for those features to be deleted? (Purposeful vs. errant omission.)**
-Options:
-- Ask the contributor if these should be captured or deleted.
-- The other option is to perform partial capture and have the contributor inform us that those features need to be deleted.
 
 <a name="full-conflation"></a><h3 id="full-conflation">Full conflation</h3>
 
