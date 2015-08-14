@@ -202,3 +202,6 @@ Things to avoid:
 2. Notify the contributor/submitter that the data has been added to Places and request s/he review the data in Places Editor for accuracy and completeness
 3. Update Data Seed Tracking and the [Places Data Sources](https://docs.google.com/a/doi.gov/spreadsheets/d/1dXwwszQbF1hBOJZ2BCH37LAGY-VgpO8vOBN2XzQc6EQ/edit?usp=sharing) spreadsheet
 4. Attend to follow-ups as necessary. For complex fixes, consider opening a new issue on Github.
+
+###Spatial Join
+![Spatial join procedure diagram](https://raw.githubusercontent.com/jakecoolidge/working-images/master/spatial-join-procedure-diagram.png)
