@@ -9,9 +9,16 @@ level: advanced
 
 **Under construction**
 
+---
+layout: support
+section: places
+title: Seeding Data in Places
+level: advanced
+---
+
 This document covers both administrative tasks and technical procedures. The administrative tasks help us keep track of our progress and keep our data providers informed of the process. The technical procedures cover the preparation and loading large amounts of GIS data into Places that are at least minimally compliant with our tagging guidelines and topology/geometry standards. It is intended for NPMap staff with firm knowledge of QGIS, JOSM, and other tools used internally by the team.
 
-1. [Get ready: tools you'll be using](#get-ready-tools)
+1. [Get ready: useful resources and tools you'll be using](#get-ready-tools)
 2. [Data received: initiate tracking and communication](#data-received)
 3. [Review and prepare data in QGIS](#review-data-in-qgis)
 4. [Working with the data in JOSM](#working-with-josm)
@@ -23,10 +30,13 @@ This document covers both administrative tasks and technical procedures. The adm
   6. [Updating tags](#updating-tags)
 5. [Wrap up](#wrap-up)
 
-<a name="get-ready-tools"></a><h2 id="get-ready-tools">Get ready: tools you'll be using</h2>
+<a name="get-ready-tools"></a><h2 id="get-ready-tools">Get ready: useful resources and tools you'll be using</h2>
 
 - An [overview of Places](http://www.nps.gov/npmap/tools/places) and the [data call](http://insidemaps.nps.gov/places/data-call/)
-- Familiarize yourself with Places data geometry and tagging standards/best practices. You'll be making potentially big updates to Places, so this is important.
+- [Places Editor](http://insidemaps.nps.gov/places/editor/)
+- The [Tracing Guide](http://www.nps.gov/npmap/tools/places/tracing-guide/) provides an introduction to Places data geometry and tagging standards/best practices. More detailed information on Places tags can be found here *(internal NPS only)*:
+  - [Places Preset tags](https://drive.google.com/open?id=1sQZRUZDe8vPu8PANxoIc5k0Pv85xNd5ae4uGJ0fwEt0): a spreadsheet that lists data types and tags supported in Places
+  - [nps: tags](https://drive.google.com/open?id=1CsCc_fLjrnBnOvdlguDnc0UfRqM_OQAitor4HOA2JVE): a spreadsheet that lists deprecated NPS-specific tags and those that will be supported moving forward
 - [Github issue tracking](https://github.com/nationalparkservice/places-data/issues)
 - "Metadata" spreadsheets
   - [Data Seed Tracking](https://docs.google.com/a/doi.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit?usp=sharing)
@@ -47,9 +57,6 @@ This document covers both administrative tasks and technical procedures. The adm
     - Simplifying ways
     - Combining, splitting, and ungluing ways
   - Learn more about setting up JOSM specifically to work with Places [here](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM). Included in this how-to is information about the plugins you'll need to read shapefiles into JOSM.
-- [Places Editor](http://insidemaps.nps.gov/places/editor/) and [Tracing Guide](http://www.nps.gov/npmap/tools/places/tracing-guide/)
-  - [Places Preset tags]()
-  - [nps: tags]()
 
 <a name="data-received"></a><h2 id="data-received">Data received: initiate tracking and communication</h2>
 
@@ -58,12 +65,12 @@ We'll be using our email accounts, Github, and spreadsheets stored in Google Dri
 Emails with data should come into the npmap@nps.gov inbox. If data contributors follow the instructions outlined in the [Data Call support page,](http://insidemaps.nps.gov/places/data-call/) emails should arrive with the subject line, "NPMap Data Call Submission". This won't always be the case though.
 
 1. Email comes in
-2. Create an issue on the [places-data Github repository](https://github.com/nationalparkservice/places-data/issues), include the park unit and the the data theme (ex., "BLRI trails")
-3. Label the new issue "data-seed-request"
-4. Assign yourself to the issue if you plan to work on it right away
-5. In the body of the issue, add any relevant details from the contributor's email *(do not disclose contact information),* and add a link to this issue in the Data Seed Tracking spreadsheet
-3. Add a row to our internal tracking spreadsheet, [Data Seed Tracking](https://docs.google.com/a/doi.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit?usp=sharing); as this isn't public-facing, you can add the contributor's contact info here
-4. Place a copy of the data in the [Places Data Dump](https://drive.google.com/open?id=0B9Ygi7kxEFrBfmUzU2NBdHhVUnFtdlpPdzE3dFB5MHVRTktURUhkc3k3U1BmSlRaa0lTb2s) directory in our Google Drive.
+2. Place a copy of the data in the [Places Data Dump](https://drive.google.com/open?id=0B9Ygi7kxEFrBfmUzU2NBdHhVUnFtdlpPdzE3dFB5MHVRTktURUhkc3k3U1BmSlRaa0lTb2s) directory in our Google Drive.
+3. Create an issue on the [places-data Github repository](https://github.com/nationalparkservice/places-data/issues), include the park unit and the the data theme (ex., "BLRI trails")
+4. Label the new issue "data-seed-request"
+5. Assign yourself to the issue if you plan to work on it right away
+6. In the body of the issue, add any relevant details from the contributor's email *(do not disclose contact information),* add a link to the data's location on the shared drive (created in Step 2 above), and add a link to this issue in the Data Seed Tracking spreadsheet
+7. Add a row to our internal tracking spreadsheet, [Data Seed Tracking](https://docs.google.com/a/doi.gov/spreadsheets/d/1VJs5-jZqEQiNgjzU3F914Dwo4K743dPjwSEEEHjPLNI/edit?usp=sharing); as this isn't public-facing, you can add the contributor's contact info here
 
 <a name="review-data-in-qgis"></a><h2 id="review-data-in-qgis">Review and prepare data in QGIS</h2>
 
@@ -74,7 +81,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 4. **Bulk operrations.**
   - Some operations, like deleting unnecessary features well outside of park boundaries or deleting unnecessary attribute columns, may be easier to complete inside QGIS. It depends on your preference.
 5. **Review the projection.**
-  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic coordinate systems, like WGS 84 and NAD 83, will not work.  Trial and error might be required to find a suitable projected coordinate system (PCS). One that has consistently worked for me is USA_Contiguous_Albers_Equal_Area_Conic, EPSG 102003. It uses NAD 83, which doesn't create problems when working with data using WGS 84. Strangely, Web Mercator, EPSG 3857, has caused problems upon opening in JOSM.
+  - What projection is the data in? Data may need to be reprojected in order to load in JOSM; save as a shapefile when doing so (see next). Geographic coordinate systems, like WGS 84 and NAD 83, will not work.  Trial and error might be required to find a suitable projected coordinate system (PCS). One that has consistently worked for me is USA_Contiguous_Albers_Equal_Area_Conic, EPSG 102003. Strangely, Web Mercator, EPSG 3857, has caused problems upon opening in JOSM.
 4. **Convert data format.**
   - With [the appropriate plugin](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM#2-open-josm-and-install-plugins-for-reading-shapefiles-into-josm) installed, JOSM can load shapefiles but not geodatabases; **save** other formats (geodatabase feature classes, ect.) as shapefiles, with an appropriate projection (see above).
 
@@ -84,7 +91,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 
 1. In JOSM, open the shapefile created above (File -> Open / Cmd+O on a Mac)
 2. Turn on imagery and verify features are in their proper locations (refer back to your QGIS view, using imagery from OpenLayers as necessary). If features are really off, you'll need to go back and save shapefiles using a different projection.
-3. Download data from Places *as a new layer.* The extent of the features downloaded will be based on the new data you opened in the previous step. This new layer will contain the existing data that you will either replace or add to using data from the new shapefile-based layer.
+3. Download data from Places *as a new layer.* (To connect to the Places DB with JOSM, see [these instructions.](https://github.com/nationalparkservice/npmap-scratch/wiki/Uploading-data-to-Places-using-JOSM)) The extent of the features downloaded will be based on the new data you opened in the previous step. This new layer will contain the existing data that you will either replace or add to using data from the new shapefile-based layer.
 4. Toggle between the existing data layer and shapefile-based layer. Does Places have existing data of any kind in the area covered by the new data?
   - No: You may proceed without conflating data; see [Direct upload without conflation.](#direct-upload)
   - Yes: We'll need to integrate new and existing datasets, continue...
@@ -199,8 +206,8 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 <h3 id="updating-tags">Updating Tags</h3>
 
 ####Minimum tagging requirements, all features
-- Source system: typically the name of the geodatabase or shapefile the data is derived. Capture using the `nps:source_system` tag. Example: `NPS Buildings`
-- Source system primary key: the name of the contributor's primary key/unique id. Capture using the `nps:source_system_key`. Example: `OBJECTID`
+- Source system: typically the name of the geodatabase or shapefile the data is derived from. Capture using the `nps:source_system` tag. Example: `"nps:source_system":"NPS Buildings"`
+- Source system primary key: the name of the contributor's primary key/unique id. Capture using the `nps:source_system_key`. Example: `"nps:source_system_key":"OBJECTID"`
 - Source system primary key value: if the primary key is GeometryID, capture using `nps:geometry_id`; otherwise capture using `nps:source_system_key_value`.
 - Name: capture using the `name` tag.
 - Unit code: capture using `nps:unit_code` and use lowercase. Example: `goga`
