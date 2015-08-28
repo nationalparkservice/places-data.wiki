@@ -6,4 +6,6 @@ Wind Cave NP | wica | [link](https://github.com/nationalparkservice/places-data/
 Tule Springs Fossil Beds | tusk | [link](https://github.com/nationalparkservice/places-data/issues/3) | | IRMA
 Honouliuli National Monument | hono | [link](https://github.com/nationalparkservice/places-data/issues/3) | | IRMA
 Pullman National Monument | pull | [link](https://github.com/nationalparkservice/places-data/issues/3) | | IRMA
+National Capital Parks-East | nace | [link](https://github.com/nationalparkservice/places-data/issues/7) | | WSD
+Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | 
 
