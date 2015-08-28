@@ -10,3 +10,4 @@ National Capital Parks-East | nace | [link](https://github.com/nationalparkservi
 Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | WSD
 Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD
 Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD
+Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | | BLM
