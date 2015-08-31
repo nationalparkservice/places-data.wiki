@@ -23,5 +23,5 @@ Governors Island National Monument | gois | [link](https://github.com/nationalpa
 Weir Farm National Historic Site | wefa | [link](https://github.com/nationalparkservice/places-data/issues/113) | | IRMA
 San Antonio Missions National Historic Park | saan | [link](https://github.com/nationalparkservice/places-data/issues/124) | | WSD
 Shenandoah National Park | shen | [link](https://github.com/nationalparkservice/places-data/issues/125) | | SHEN
-Jefferson National Expansion Memorial | jeff | [link](https://github.com/nationalparkservice/places-data/issues/129) | | WSD
+Jefferson National Expansion Memorial | jeff | [link](https://github.com/nationalparkservice/places-data/issues/129) | | IRMA
 
