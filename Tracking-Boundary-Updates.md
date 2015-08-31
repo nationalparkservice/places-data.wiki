@@ -12,7 +12,7 @@ Curecanti National Recreation Area | cure | [link](https://github.com/nationalpa
 Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD
 Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | | BLM
 Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD
-World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | | Land Resources Division
+World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | 8/31/15 | Land Resources Division
 American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | | Land Resources Division
 Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/90) | | WSD
 Blue Ridge Parkway | blri | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | BLRI
