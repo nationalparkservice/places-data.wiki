@@ -6,15 +6,15 @@ Wind Cave NP | wica | [link](https://github.com/nationalparkservice/places-data/
 Tule Springs Fossil Beds | tusk | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
 Honouliuli National Monument | hono | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
 Pullman National Monument | pull | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
-National Capital Parks-East | nace | [link](https://github.com/nationalparkservice/places-data/issues/7) | | WSD | 
-Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | WSD | 
-Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD | 
-Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD |
-Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | | BLM |
-Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD |
+National Capital Parks-East | nace | [link](https://github.com/nationalparkservice/places-data/issues/7) | | WSD_Parks | 
+Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | WSD_Parks | 
+Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks | 
+Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks |
+Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | | Bureau of Land Management |
+Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD_Parks |
 World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | 8/31/15 | Land Resources Division |
 American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | | Land Resources Division |
-Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/90) | | WSD |
+Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/90) | | WSD_Parks |
 Blue Ridge Parkway | blri | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | BLRI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbbFpwWlJCU1FPNHc)
 Gateway National Recreation Area | gate | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | GATE | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
 Statue Of Liberty National Monument | stli | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | STLI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
