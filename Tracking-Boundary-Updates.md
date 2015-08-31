@@ -10,7 +10,7 @@ National Capital Parks-East | nace | [link](https://github.com/nationalparkservi
 Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | WSD_Parks | 
 Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks | 
 Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks |
-Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | | Bureau of Land Management |
+Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | 8/31/15 | Bureau of Land Management |
 Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD_Parks |
 World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | 8/31/15 | Land Resources Division |
 American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | | Land Resources Division |
