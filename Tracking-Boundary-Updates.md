@@ -22,5 +22,5 @@ Ellis Island | stli | [link](https://github.com/nationalparkservice/places-data/
 Governors Island National Monument | gois | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | GOIS | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
 Weir Farm National Historic Site | wefa | [link](https://github.com/nationalparkservice/places-data/issues/113) | 8/31/15 | Land Resources Division |
 San Antonio Missions National Historic Park | saan | [link](https://github.com/nationalparkservice/places-data/issues/124) | 8/31/15 | SAAN |
-Shenandoah National Park | shen | [link](https://github.com/nationalparkservice/places-data/issues/125) | | SHEN | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbS3AzTnlJTXRoUUk)
+Shenandoah National Park | shen | [link](https://github.com/nationalparkservice/places-data/issues/125) | 8/31/15 | SHEN | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbS3AzTnlJTXRoUUk)
 Jefferson National Expansion Memorial | jeff | [link](https://github.com/nationalparkservice/places-data/issues/129) | | Land Resources Division |
