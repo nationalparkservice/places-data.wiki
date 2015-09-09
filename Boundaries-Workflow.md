@@ -20,51 +20,120 @@ Admittedly, this may only work for a few parks, but we should set it up so it's 
 - What is a park's relative importance for prioritizing?
 - Is a park urban? (Is the measure we care about urban or just general park crowdedness? Perhaps at small scales, the issue is simple park crowdedness, but at larger scales, it's an issue of urbanness).
 
-###CartoDB Table: `master_boundaries`
+###CartoDB Table: `parks_master`
 
 ####Field Names:
+- `cartodb_id`  
+Data Type: (number)  
+Description: mandatory.
 
-- `unit_name`: The simplest version of a park name with no designation. Example: Shenandoah, Grand Canyon, Crater Lake.
+- `unit_name`  
+Data Type: (string)  
+Description: The simplest version of a park name with no designation. Example: Shenandoah, Grand Canyon, Crater Lake.
 
-- `unit_designation_abbr`: The abbreviated designation for a park, capitalized. Example: NP, NHS, NRA
+- `unit_designation_abbr`  
+Data Type: (string)  
+Description: The abbreviated designation for a park, capitalized. Example: NP, NHS, NRA
 
-- `unit_designation_full`: The fully spelled-out designation for a park. National Park, National Historic Site, National Recreation Area.
+- `unit_designation_full`  
+Data Type: (string)   
+Description: The fully spelled-out designation for a park. National Park, National Historic Site, National Recreation Area.
 
-- `unit_code`: The parks four-letter code, lowercase. Example: romo, yell, blri.
+- `unit_code`  
+Data Type: (string)  
+Description: The parks four-letter code, lowercase. Example: romo, yell, blri.
 
-- `unit_area`: The area of the park that could be used for determining initial min zoom setting in a short SQL script run over newly entered park boundaries.
+- `unit_area`  
+Data Type: (number)  
+Description: The area of the park that could be used for determining initial min zoom setting in a short SQL script run over newly entered park boundaries.  
+SQL: ...for initial generation...
 
-- `unit_rank`: A rank of relative cartographic prominence of parks that impacts labeling decisions. 1-5 with 1 being the highest ranking and 5 the lowest. (Perhaps unnecessary thanks to min_zoom_label. Maybe more to help us make decisions.)
+- `unit_visitors`  
+Data Type: (number)  
+Description: The average number of visitors a park receives per year that could be used for determining initial min zoom setting in a short SQL script run over newly entered park boundaries. 
+SQL: ...for initial generation...
 
-- `unit_urban`: Either true or false. To help determine if a different set of rules should be applied for labeling and styling other features within the park.
+- `unit_rank`  
+Data Type: (number)  
+Description: A rank of relative cartographic prominence of parks that impacts labeling decisions. 1-5 with 1 being the highest ranking and 5 the lowest. (Perhaps unnecessary thanks to min_zoom_label. Maybe more to help us make decisions.)  
+SQL: ...for initial generation...
 
-- `unit_simplification`: Either "point" or "line". Should the simplified representation of this park be a point or a polygon?
+- `unit_urban`  
+Data Type: (boolean)  
+Description: Either true or false. To help determine if a different set of rules should be applied for labeling and styling other features within the park.
 
-- `ldir`: The label direction. Examples: N, S, E, W, NE, SE, SW, NW.
+- `unit_simplification`  
+Data Type: (string)  
+Description: Either "point" or "line". Should the simplified representation of this park be a point or a polygon?
 
-- `min_zoom_poly`: The minimum zoom at which a park's representation becomes it's full polygon (before this point, each park defaults to it's indicated simplified representation – either point or line). Note: At this point, a park's simplified representation becomes transparent, but remains in the vector tiles for labeling.
+- `ldir`  
+Data Type: (string)  
+Description: The label direction. Examples: N, S, E, W, NE, SE, SW, NW.  
+SQL: ...for initial generation...
 
-- `min_zoom_border`: The minimum zoom at which a park's darker green border is added.
+- `min_zoom_poly`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's representation becomes it's full polygon (before this point, each park defaults to it's indicated simplified representation – either point or line). Note: At this point, a park's simplified representation becomes transparent, but remains in the vector tiles for labeling.  
+SQL: ...for initial generation...
 
-- `min_zoom_tint_band`: The minimum zoom at which a park's lighter green tint band is added.
+- `min_zoom_border`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's darker green border is added.  
+SQL: ...for initial generation...
 
-- `min_zoom_Label_abbr`: The minimum zoom at which a park's label is shown with an abbreviated designation.
+- `min_zoom_tint_band`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's lighter green tint band is added.  
+SQL: ...for initial generation...
 
-- `min_zoom_Label_full`: The minimum zoom at which a park's label is shown with it's fully spelled-out designation.
+- `min_zoom_label_abbr`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's label is shown with an abbreviated designation.  
+SQL: ...for initial generation...
 
-- `min_zoom_label_center`: The minimum zoom at which a park's label is shown centered over it's point (must always be an equal or larger number than min_zoom_poly)
+- `min_zoom_label_full`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's label is shown with it's fully spelled-out designation.  
+SQL: ...for initial generation...
 
-- `geom_poly`: The polygon geometry of the park boundary. Every park in our database must have one.
+- `min_zoom_label_center`  
+Data Type: (number)  
+Description: The minimum zoom at which a park's label is shown centered over it's point (must always be an equal or larger number than min_zoom_poly)  
+SQL: ...for initial generation...
 
-- `geom_point`: The point representation of the park, also used for labeling. SQL-generated (Point_On_Surface) from the polygon, but can be moved manually.
+- `geom_poly` a.k.a. `the_geom`  
+Data Type: (geometry)  
+Description: The polygon geometry of the park boundary. Every park in our database must have one.
 
-- `geom_line`: The line representation of the park, also used for labeling. SQL-generated from the polygon, btu can be adjusted manually.
+- `geom_point`  
+Data Type: (geometry)  
+Description: The point representation of the park, also used for labeling. SQL-generated (Point_On_Surface) from the polygon, but can be moved manually.  
+**Note**: We know that CartoDB doesn't like us to store multiple geometries in a table. We just wanted to add this to show our interest.  
+SQL: ...for initial generation...
 
-- `date_created`: The date this park was added to our master_boundaries table (essentially, when NPMap started keeping track of the boundary).
+- `geom_line`  
+Data Type: (string)  
+Description: The line representation of the park, also used for labeling. SQL-generated from the polygon, btu can be adjusted manually.  
+**Note**: We know that CartoDB doesn't like us to store multiple geometries in a table. We just wanted to add this to show our interest.  
+SQL: ...for initial generation...
 
-- `last_updated`: The date when this park's polygon was last updated.
+- `date_created`  
+Data Type: (date)  
+Description: The date this park was added to our master_boundaries table (essentially, when NPMap started keeping track of the boundary).
 
-- `data_source`: The source for this park's GIS boundary data. Either Lands, Region, or Park. Should apply to the most recent update.
+- `last_updated`  
+Data Type: (date)  
+Description: The date when this park's polygon was last updated.
+
+- `data_source`  
+Data Type: (string)  
+Description: The source for this park's GIS boundary data. Either Lands, Region, or Park. Should apply to the most recent update.
+
+###Mapbox Data Source Names
+I propose we rename our two core data sources we publish to Mapbox:   
+
+1. `#nps_parks` - Contains park boundaries and eventually hydro features as well. Geared towards data that doesn't update very often and cannot be edited in the Places Editor.   
+2. `#nps_places` - Contains all our data from Places (trails, roads, buildings, poi's, etc) that gets updated on an ongoing basis.
 
 ###Big Questions:
 
