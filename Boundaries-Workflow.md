@@ -135,6 +135,36 @@ I propose we rename our two core data sources we publish to Mapbox:
 1. `#nps_parks` - Contains park boundaries and eventually hydro features as well. Geared towards data that doesn't update very often and cannot be edited in the Places Editor.   
 2. `#nps_places` - Contains all our data from Places (trails, roads, buildings, poi's, etc) that gets updated on an ongoing basis.
 
+###SQL
+In case we need to manage this table from our own PostGIS database, here's some CREATE TABLE script for what I'm imagining:
+```sql
+CREATE TABLE park_master (
+  unit_id int, --pk
+  unit_name char(50),
+  unit_designation_abbr char(4),
+  unit_designation_full char(50),
+  unit_code char(4),
+  unit_area real,
+  unit_visitors int,
+  unit_rank int,
+  unit_urban boolean,
+  unit_simplification char(5),
+  ldir char(2),
+  min_zoom_poly int,
+  min_zoom_border int,
+  min_zoom_tint_band int,
+  min_zoom_label_abbr int,
+  min_zoom_label_full int,
+  min_zoom_label_center int,
+  geom_poly geometry,
+  geom_point geometry,
+  geom_line geometry
+  date_created date,
+  last_updated date,
+  data_source char(50),
+);
+```
+
 ###Big Questions:
 
 - Can we store more than one geometry field in the master table?
