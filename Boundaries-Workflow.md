@@ -27,15 +27,19 @@ Admittedly, this may only work for a few parks, but we should set it up so it's 
 Data Type: (number)  
 Description: mandatory.
 
-- `unit_name`  
+- `unit_name_short`  
 Data Type: (string)  
 Description: The simplest version of a park name with no designation. Example: Shenandoah, Grand Canyon, Crater Lake.
 
-- `unit_designation_abbr`  
+- `unit_name_long`  
+Data Type: (string)  
+Description: The simplest version of a park name with no designation. Example: Shenandoah, Grand Canyon, Crater Lake.
+
+- `unit_desig_short`  
 Data Type: (string)  
 Description: The abbreviated designation for a park, capitalized. Example: NP, NHS, NRA
 
-- `unit_designation_full`  
+- `unit_desig_long`  
 Data Type: (string)   
 Description: The fully spelled-out designation for a park. National Park, National Historic Site, National Recreation Area.
 
@@ -86,12 +90,12 @@ Data Type: (number)
 Description: The minimum zoom at which a park's lighter green tint band is added.  
 SQL: ...for initial generation...
 
-- `min_zoom_label_abbr`  
+- `min_zoom_label_short`  
 Data Type: (number)  
 Description: The minimum zoom at which a park's label is shown with an abbreviated designation.  
 SQL: ...for initial generation...
 
-- `min_zoom_label_full`  
+- `min_zoom_label_long`  
 Data Type: (number)  
 Description: The minimum zoom at which a park's label is shown with it's fully spelled-out designation.  
 SQL: ...for initial generation...
@@ -101,7 +105,7 @@ Data Type: (number)
 Description: The minimum zoom at which a park's label is shown centered over it's point (must always be an equal or larger number than min_zoom_poly)  
 SQL: ...for initial generation...
 
-- `geom_poly` a.k.a. `the_geom`  
+- `geom_poly`
 Data Type: (geometry)  
 Description: The polygon geometry of the park boundary. Every park in our database must have one.
 
