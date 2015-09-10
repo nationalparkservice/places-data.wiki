@@ -172,7 +172,7 @@ CREATE TABLE boundaries (
 
 ###SQL
 Used to create the above table from the existing tables we have:
-```
+```sql
 SELECT
        render_park_labels.tm2_key                                          AS "unit_id", 
        render_park_labels.short_name                                       AS "unit_name_short", 
