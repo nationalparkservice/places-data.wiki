@@ -154,8 +154,7 @@ CREATE TABLE boundaries (
   unit_rank smallint,
   unit_urban smallint, --need in MB studio
   unit_simplification text, 
-  ldir_degrees numeric,
-  ldir_text text, --need in MB studio
+  ldir text, --need in MB studio
   min_zoom_poly smallint, --need in MB studio
   min_zoom_border smallint, --need in MB studio
   min_zoom_tint_band smallint, --need in MB studio
