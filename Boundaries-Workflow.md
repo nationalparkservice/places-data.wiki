@@ -142,31 +142,32 @@ I propose we rename our two core data sources we publish to Mapbox:
 ###SQL
 In case we need to manage this table from our own PostGIS database, here's some CREATE TABLE script for what I'm imagining:
 ```sql
-CREATE TABLE park_master (
-  unit_id int, --pk
-  unit_name_short text,
-  unit_name_long text,
-  unit_desig_abbr text,
-  unit_desig_full text,
-  unit_code text,
+CREATE TABLE boundaries (
+  unit_id smallint,
+  unit_name_short text, --need in MB studio
+  unit_name_long text, --need in MB studio
+  unit_desig_abbr text, --need in MB studio
+  unit_desig_full text, --need in MB studio
+  unit_code text, --need in MB studio
   unit_area numeric,
   unit_visitors numeric,
   unit_rank smallint,
-  unit_urban smallint,
-  unit_simplification text,
-  ldir text,
-  min_zoom_poly int,
-  min_zoom_border int,
-  min_zoom_tint_band int,
-  min_zoom_label_abbr int,
-  min_zoom_label_full int,
-  min_zoom_label_center int,
+  unit_urban smallint, --need in MB studio
+  unit_simplification text, 
+  ldir_degrees numeric,
+  ldir_text text, --need in MB studio
+  min_zoom_poly smallint, --need in MB studio
+  min_zoom_border smallint, --need in MB studio
+  min_zoom_tint_band smallint, --need in MB studio
+  min_zoom_label_short smallint, --need in MB studio
+  min_zoom_label_long smallint, --need in MB studio
+  min_zoom_label_center smallint, --need in MB studio
   geom_poly geometry,
   geom_point geometry,
   geom_line geometry
   date_created date,
   last_updated date,
-  data_source char(50),
+  data_source text),
 );
 ```
 
