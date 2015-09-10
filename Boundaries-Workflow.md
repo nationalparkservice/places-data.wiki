@@ -170,6 +170,51 @@ CREATE TABLE boundaries (
 );
 ```
 
+###SQL
+Used to create the above table from the existing tables we have:
+```
+SELECT
+       render_park_labels.tm2_key                                          AS "unit_id", 
+       render_park_labels.short_name                                       AS "unit_name_short", 
+       render_park_labels.long_name                                        AS "unit_name_long", 
+       Regexp_replace(label_points.display_name, '.+\s(\w+?)$', '\1', 'g') AS "unit_desig_abbr", 
+       label_points.designation                                            AS "unit_desig_full", 
+       Lower(render_park_labels.unit_code)                                 AS "unit_code", 
+       render_park_labels.area                                             AS "unit_area", 
+       label_points.visitors                                               AS "unit_visitors", 
+       0                                                                   AS "unit_rank", 
+       render_park_labels.urban_area                                       AS "unit_urban", 
+       CASE 
+         WHEN render_park_lines.line_geom IS NULL THEN 'point' 
+         ELSE 'line' 
+       end                                                                 AS "unit_simplification", 
+       render_park_labels.ldir                                             AS "ldir", 
+       render_park_labels.minzoompoly                                      AS "min_zoom_poly", 
+       label_points.minzoompoly + 5                                        AS "min_zoom_border", 
+       label_points.minzoompoly + 6                                        AS "min_zoom_tint_band", 
+       render_park_labels.show_label_zoom                                  AS "min_zoom_label_short", 
+       label_points.minzoompoly + 5                                        AS "min_zoom_label_long", 
+       CASE 
+         WHEN render_park_labels.minzoompoly <= 9 THEN 
+         render_park_labels.minzoompoly + 3 
+         ELSE 100 
+       end                                                                 AS "min_zoom_label_center", 
+       label_points.poly_geom                                              AS "geom_poly", 
+       render_park_labels.point_geom                                       AS "geom_point", 
+       render_park_lines.line_geom                                         AS "geom_line", 
+       cartodb_parks.created_at                                            AS "date_created", 
+       cartodb_parks.updated_at                                            AS "last_updated", 
+       label_points.poly_source                                            AS "data_source" 
+FROM   render_park_labels 
+       JOIN label_points 
+         ON Lower(render_park_labels.unit_code) = Lower(label_points.unit_code) 
+       JOIN cartodb_parks 
+         ON Lower(render_park_labels.unit_code) = Lower(cartodb_parks.unit_code) 
+       FULL OUTER JOIN render_park_lines 
+                    ON Lower(render_park_labels.unit_code) = Lower( 
+                       render_park_lines.unit_code);
+```
+
 ###Big Questions:
 
 - Can we store more than one geometry field in the master table?
