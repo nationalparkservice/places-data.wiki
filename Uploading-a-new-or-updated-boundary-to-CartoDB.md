@@ -7,6 +7,6 @@
 ```sql
 UPDATE parks SET poly_source = 'unit_code', the_geom = (SELECT the_geom FROM new_boundary_table) WHERE unit_code = 'unit_code'
 ```
-*Note: replace `unit_code` with the appropriate code, and `new_boundary_table` with the name of the table created with the uploaded boundary*
+*Note: replace `unit_code` with the appropriate code, and `new_boundary_table` with the name of the table created with the uploaded boundary*.
 
 If successful, the `updated_at` field should display the current day and time. Delete the `new_boundary_table` was complete.
