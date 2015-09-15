@@ -11,7 +11,7 @@ Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-da
 Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks | 
 Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks |
 Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | 8/31/15 | Bureau of Land Management |
-Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD_Parks and Land Resources Division |
+Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD_Parks + Land Resources Division |
 World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | 8/31/15 | Land Resources Division |
 American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | 9/15/15 | Land Resources Division |
 Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/140) | | WSD_Parks |
