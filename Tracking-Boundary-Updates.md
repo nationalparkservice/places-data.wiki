@@ -20,7 +20,7 @@ Gateway National Recreation Area | gate | [link](https://github.com/nationalpark
 Statue Of Liberty National Monument | stli | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | STLI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
 Ellis Island | stli | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | STLI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
 Governors Island National Monument | gois | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | GOIS | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
-Weir Farm National Historic Site | wefa | [link](https://github.com/nationalparkservice/places-data/issues/113) | 9/11/2015 | WEFA | [link](https://drive.google.com/drive/u/0/folders/0B0AXEdn7N9KbNVhscV96aGJ2TWM)
+Weir Farm National Historic Site | wefa | [link](https://github.com/nationalparkservice/places-data/issues/113) | 9/11/15 | WEFA | [link](https://drive.google.com/drive/u/0/folders/0B0AXEdn7N9KbNVhscV96aGJ2TWM)
 San Antonio Missions National Historic Park | saan | [link](https://github.com/nationalparkservice/places-data/issues/124) | 8/31/15 | SAAN |
 Shenandoah National Park | shen | [link](https://github.com/nationalparkservice/places-data/issues/125) | 9/15/15 | SHEN | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbS3AzTnlJTXRoUUk)
 Jefferson National Expansion Memorial | jeff | [link](https://github.com/nationalparkservice/places-data/issues/129) | | Land Resources Division |
