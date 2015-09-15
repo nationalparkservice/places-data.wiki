@@ -13,8 +13,8 @@ Black Canyon Of The Gunnison National Park | blca | [link](https://github.com/na
 Grand Canyon-Parashant National Monument | para | [link](https://github.com/nationalparkservice/places-data/issues/35) | 8/31/15 | Bureau of Land Management |
 Saint Croix National Scenic Riverway | sacn | [link](https://github.com/nationalparkservice/places-data/issues/78) | | WSD_Parks |
 World War II Valor in the Pacific National Monument | valr | [link](https://github.com/nationalparkservice/places-data/issues/88) | 8/31/15 | Land Resources Division |
-American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | | Land Resources Division |
-Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/90) | | WSD_Parks |
+American Memorial Park | amme | [link](https://github.com/nationalparkservice/places-data/issues/90) | 9/15/15 | Land Resources Division |
+Haleakala National Park | hale | [link](https://github.com/nationalparkservice/places-data/issues/140) | | WSD_Parks |
 Blue Ridge Parkway | blri | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | BLRI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbbFpwWlJCU1FPNHc)
 Gateway National Recreation Area | gate | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | GATE | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
 Statue Of Liberty National Monument | stli | [link](https://github.com/nationalparkservice/places-data/issues/103) | 8/10/15 | STLI | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbdzRsRHlHdlpUSWM)
