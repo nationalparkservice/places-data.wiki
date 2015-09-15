@@ -3,9 +3,9 @@ Since the Data Call: July 31st 2015. Link to `data` only if park-specific bounda
 park_name | unit_code |  issue | updated | source | data
 --------- | --------- | ------ | ------- | ------ | ----
 Wind Cave NP | wica | [link](https://github.com/nationalparkservice/places-data/issues/111) | 8/25/15 | Land Resources Division |
-Tule Springs Fossil Beds | tusk | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
-Honouliuli National Monument | hono | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
-Pullman National Monument | pull | [link](https://github.com/nationalparkservice/places-data/issues/3) | | Land Resources Division |
+Tule Springs Fossil Beds | tusk | [link](https://github.com/nationalparkservice/places-data/issues/3) | 9/1/15 | Land Resources Division |
+Honouliuli National Monument | hono | [link](https://github.com/nationalparkservice/places-data/issues/3) | 9/1/15 | Land Resources Division |
+Pullman National Monument | pull | [link](https://github.com/nationalparkservice/places-data/issues/3) | 9/1/15 | Land Resources Division |
 National Capital Parks-East | nace | [link](https://github.com/nationalparkservice/places-data/issues/7) | | WSD_Parks | 
 Piscataway Park | pics | [link](https://github.com/nationalparkservice/places-data/issues/8) | | WSD_Parks | 
 Curecanti National Recreation Area | cure | [link](https://github.com/nationalparkservice/places-data/issues/33) | | WSD_Parks | 
