@@ -2,6 +2,8 @@ Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google
 
 Code blocks between steps are included simply as examples.
 
+**Step-by-step:**
+
 - `~/dev/places-data (gh-pages) ▶ git pull`
 - `~/dev/places-data (gh-pages) ▶ cd tools/`
 - `~/dev/places-data/tools (gh-pages) ▶ rm -r ../data/presets`
