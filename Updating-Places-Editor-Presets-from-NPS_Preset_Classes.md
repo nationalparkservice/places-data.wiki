@@ -1,6 +1,6 @@
 Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google.com/spreadsheets/d/1XFqkmIYMEp73q9flgNto9QJim6N5hbacgkUAgdf0rhE/edit#gid=0) spreadsheet. Changes should be reflected in Editor in only a few minutes after pushing to Github.
 
-Code blocks between steps are included simply as examples.
+Code blocks between steps are included simply as examples for reference.
 
 **Step-by-step:**
 
