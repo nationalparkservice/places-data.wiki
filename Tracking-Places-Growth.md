@@ -32,45 +32,93 @@ These images will primarily be used in blog posts and other communications aroun
 
 ## Statistics
 
-These queries are subject to change with the implementation of the new superclass/class-based data schema.
+Tracking the number of geometries by feature type added to Places since the data call (July 31st, 2015).
 
 #### Points
 
-Tracking the number of points of interest, by type, added to Places since July 31st, 2015:
-
 ```sql
-SELECT nps_type, 
-       Min(tstamp) AS first, 
-       Max(tstamp) AS last,
-       Count(*) 
-FROM   nps_render_point 
-       JOIN nodes 
-         ON nodes.id = nps_render_point.osm_id 
-WHERE  tstamp > '2015-07-31'
-GROUP  BY nps_type 
-ORDER  BY count DESC
+SELECT Count(*) 
+FROM   (SELECT osm_id, 
+               (SELECT created_time 
+                FROM   api_element_info 
+                WHERE  nps_render_point.osm_id = api_element_info.id 
+                       AND api_element_info.geometry = 'n') AS ct 
+        FROM   nps_render_point) x 
+WHERE  ct >= '2015-07-31'; 
 ```
 
 #### Areas
 
-Tracking all _newly added_ areas since July 31st, 2015 (represented by `version = '1'`; `version = '2'` represents edited features) by type (Building, Parking, etc). `nps_type = ''` represents an unspecified area, commonly an area included in a multipolygon relation or simply not tagged as a building, parking lot, etc.
+**Buildings**
 
 ```sql
-SELECT nps_type, 
-       Count(*) 
-FROM   nps_render_polygon 
-       FULL OUTER JOIN ways 
-                    ON ways.id = nps_render_polygon.osm_id 
-       FULL OUTER JOIN relations 
-                    ON relations.id = nps_render_polygon.osm_id * -1 
-WHERE  ways.tstamp > '2015-07-31' 
-        OR relations.tstamp > '2015-07-31' 
-           AND ( ways.version = '1' 
-                  OR relations.version = '1' ) 
-GROUP  BY nps_type 
-ORDER  BY count DESC
+SELECT Count(*) 
+FROM   (SELECT osm_id, 
+               superclass, 
+               class, 
+               type, 
+               (SELECT created_time 
+                FROM   api_element_info 
+                WHERE  ( nps_render_polygon.osm_id = api_element_info.id 
+                         AND api_element_info.geometry = 'w' ) 
+                        OR ( nps_render_polygon.osm_id *- 1 = 
+                             api_element_info.id 
+                             AND api_element_info.geometry = 'r' )) AS ct 
+        FROM   nps_render_polygon) x 
+WHERE  ct >= '2015-07-31' 
+       AND superclass = 'building'; 
+```
+
+**Parking Lots**:
+
+```sql
+SELECT Count(*) 
+FROM   (SELECT osm_id, 
+               superclass, 
+               class, 
+               type, 
+               (SELECT created_time 
+                FROM   api_element_info 
+                WHERE  nps_render_polygon.osm_id = api_element_info.id 
+                       AND ( api_element_info.geometry = 'w' 
+                              OR api_element_info.geometry = 'r' )) AS ct 
+        FROM   nps_render_polygon) x 
+WHERE  ct >= '2015-07-31' 
+       AND superclass = 'parking';
 ```
 
 #### Lines
 
-These will be queried by superclass `Road` and `Trail` once the new schema has been implemented.
+**Roads**:
+
+```sql
+SELECT Count(*) 
+FROM   (SELECT osm_id, 
+               superclass, 
+               class, 
+               type, 
+               (SELECT created_time 
+                FROM   api_element_info 
+                WHERE  nps_render_line.osm_id = api_element_info.id 
+                       AND api_element_info.geometry = 'w') AS ct 
+        FROM   nps_render_line) x 
+WHERE  ct >= '2015-07-31' 
+       AND superclass = 'road'; 
+```
+
+**Trails**:
+
+```sql
+SELECT Count(*) 
+FROM   (SELECT osm_id, 
+               superclass, 
+               class, 
+               type, 
+               (SELECT created_time 
+                FROM   api_element_info 
+                WHERE  nps_render_line.osm_id = api_element_info.id 
+                       AND api_element_info.geometry = 'w') AS ct 
+        FROM   nps_render_line) x 
+WHERE  ct >= '2015-07-31' 
+       AND superclass = 'trail'; 
+```
