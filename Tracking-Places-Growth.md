@@ -8,7 +8,7 @@ The areas most suitable for capturing screenshots depend on both current Places 
 
 #### Capturing
 
-Screenshots can be captured either through [Mapshot](http://insidemaps.nps.gov/mapshot/?basemap=park-tiles-3&exportRetina=true), using Park Tiles 3, or directly in [Places Editor](http://insidemaps.nps.gov/places/editor/). The former is preferable, given the parameters available directly through the URL (image height, width, zoom, lat, lon), while the latter is only useful insofar as the browser window size is manually maintained.
+Screenshots can be captured either through [Mapshot](http://insidemaps.nps.gov/mapshot/?basemap=park-tiles-3&exportRetina=true), using either X-Ray View or Park Tiles 3, or directly in [Places Editor](http://insidemaps.nps.gov/places/editor/). The former is preferable, given the parameters available directly through the URL (image height, width, zoom, lat, lon), while the latter is only useful insofar as the browser window size is manually maintained.
 
 Capture "before" and "after" screenshots for each targeted region, along with a full view of the park (note that not all data will render at the high zoom level required to capture the entire park).
 
