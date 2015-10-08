@@ -7,6 +7,11 @@
 ```sql
 UPDATE parks SET poly_source = "unit_code", the_geom = (SELECT the_geom FROM new_boundary_table) WHERE unit_code = 'unit_code'
 ```
+or, if there are multiple parcels to the boundary:
+```sql
+UPDATE parks SET poly_source = "unit_code", the_geom = (SELECT ST_Union(the_geom) FROM new_boundary_table) WHERE unit_code = 'unit_code'
+```
+
 *Note: replace `'unit_code'` with the appropriate code, but leave `"unit_code"` as this pulls the unit_code directly from the row. Replace `new_boundary_table` with the name of the table created with the uploaded boundary*.
 
 If successful, the `updated_at` field should display the current day and time. Delete the `new_boundary_table` was complete.
