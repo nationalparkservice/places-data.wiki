@@ -31,3 +31,4 @@ Richmond National Battlefield Park | rich | [link](https://github.com/nationalpa
 Fort Point National Historic Site | fopo | [link](https://github.com/nationalparkservice/places-data/issues/152) | 9/24/15 | FOPO | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbeVNGVnpvTDdFZU0)
 Gloria Dei Church National Historic Site | glde | - | 9/11/2015 | GLDE |
 Maggie L Walker National Historic Site | mawa | [link](https://github.com/nationalparkservice/places-data/issues/167) | | MAWA | [link](https://drive.google.com/a/partner.nps.gov/folderview?id=0B8kRL6psDWmZdzhsRDNIUDUwUTg&usp=drive_web#)
+Waco Mammoth National Monument | waco | [link](https://github.com/nationalparkservice/places-data/issues/168) | | | 
