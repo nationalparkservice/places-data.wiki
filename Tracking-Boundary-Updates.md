@@ -25,7 +25,7 @@ San Antonio Missions National Historic Park | saan | [link](https://github.com/n
 Shenandoah National Park | shen | [link](https://github.com/nationalparkservice/places-data/issues/125) | 9/15/15 | SHEN | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbS3AzTnlJTXRoUUk)
 Jefferson National Expansion Memorial | jeff | [link](https://github.com/nationalparkservice/places-data/issues/129) | 9/15/15 | Land Resources Division |
 Fort Monroe National Monument | fomr | [link](https://github.com/nationalparkservice/places-data/issues/135) | 9/11/2015 | FOMR |
-Vanderbilt Mansion National Historic Site | vama | [link](https://github.com/nationalparkservice/places-data/issues/137) | | Land Resources Division | 
+Vanderbilt Mansion National Historic Site | vama | [link](https://github.com/nationalparkservice/places-data/issues/137) | 10/13/15 | Land Resources Division | 
 Hampton National Historic Site | hamp | [link](https://github.com/nationalparkservice/places-data/issues/138) | 9/15/15 | Land Resources Division | [link](https://drive.google.com/a/partner.nps.gov/folderview?id=0B9Ygi7kxEFrBeVdWTkN6aUF3ZWs&usp=sharing#)
 Richmond National Battlefield Park | rich | [link](https://github.com/nationalparkservice/places-data/issues/146) | 10/13/15 | RICH | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbaXktSkZvMXVWZWM)
 Fort Point National Historic Site | fopo | [link](https://github.com/nationalparkservice/places-data/issues/152) | 9/24/15 | FOPO | [link](https://drive.google.com/drive/u/1/folders/0B0AXEdn7N9KbeVNGVnpvTDdFZU0)
