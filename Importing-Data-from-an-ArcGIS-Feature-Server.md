@@ -5,5 +5,3 @@ A regional GIS coordinator sends you this link:
 ```
 http://inppwcagis01:6080/arcgis/rest/services/PWR/PWR_NPS_PointsOfInterest/FeatureServer
 ```
-
-It brings you to a page that looks like this:
