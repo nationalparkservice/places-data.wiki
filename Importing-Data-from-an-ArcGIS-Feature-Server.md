@@ -39,4 +39,8 @@ Entering the above will generate an unnecessarily large link to make the request
 http://inppwcagis01:6080/arcgis/rest/services/PWR/PWR_NPS_PointsOfInterest/FeatureServer/0/query?where=1+%3D+1&outfields=*&f=json
 ```
 
-More coming soon...
+### Import in QGIS
+
+Once you have the link above, importing in QGIS is pretty simple. Click the button to add a vector layer, and in the dialog box, switch the **Source type** to **Protocol**. Then make sure that **Type** is set to GeoJSON and enter the URL into the appropriate box. The services may be a little slow, so give it a minute to load your data.
+
+Once the data is loaded as a QGIS layer, you can easily save a shapefile locally and get to work filtering through the fields to organize what you need for seeding.
