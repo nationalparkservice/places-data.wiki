@@ -32,12 +32,18 @@ To get what we need out of this page we need to enter the following:
 - **Out Fields:** `*`
 - **Format**: `JSON`
 
-\*** Entering `1=1` may seem unnecessary, but it isn't – you _must_ enter some statement that evaluates to true here, and for some horrible reason, you can't just write `true` or `1`. Don't even try to use this query for anything useful like `UNITCODE=YOSE` because it probably won't work. Just get all the data and filter it later.
+\*** Entering `1=1` may seem unnecessary, but it isn't – you _must_ enter some statement that evaluates to true here, and for some horrible reason, you can't just write `true` or `1`. If you want to use this field to query by unit code, enter something like this: `UNITCODE='YOSE'`
 
 Entering the above will generate an unnecessarily large link to make the request. If you pair it down to the essentials, this is all you need:
 ```
 http://inppwcagis01:6080/arcgis/rest/services/PWR/PWR_NPS_PointsOfInterest/FeatureServer/0/query?where=1+%3D+1&outfields=*&f=json
 ```
+
+#### Gotchas
+Here are a couple things to keep an eye on for troubleshooting:   
+
+1. **MaxRecordCount**: These service requests can be limited to a certain number of records. Keep an eye on this so we can ask a park to increase or remove this limit if it's making life too difficult.   
+2. **Add Port Number:** To successfully import esri JSON into QGIS, we seem to need a port number (`:6080`) in the URL of our link. This means that URL's like this `http://insideimrgis.nps.gov/arcgis/rest/services/` should be modified to look like this: `http://insideimrgis.nps.gov:6080/arcgis/rest/services/`.
 
 ### Import in QGIS
 
