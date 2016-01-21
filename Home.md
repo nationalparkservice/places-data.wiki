@@ -1,3 +1,3 @@
-[[data seeding procedure]]
+[[Data Seeding Procedure]]
 
 [[Tracking Places Growth]]
