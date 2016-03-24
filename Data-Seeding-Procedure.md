@@ -87,7 +87,7 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 
 <a name="working-with-josm"></a><h2 id="working-with-josm">Work with the data in JOSM</h2>
 
-<a name="determine-conflation"></a><h3 id="determine-conflation"> Determine to what extent you'll need to conflate new and existing data</h3>
+<a name="determine-conflation"></a><h3 id="determine-conflation">Determine to what extent you'll need to conflate new and existing data</h3>
 
 1. In JOSM, open the shapefile created above (File -> Open / Cmd+O on a Mac)
 2. Turn on imagery and verify features are in their proper locations (refer back to your QGIS view, using imagery from OpenLayers as necessary). If features are really off, you'll need to go back and save shapefiles using a different projection.
