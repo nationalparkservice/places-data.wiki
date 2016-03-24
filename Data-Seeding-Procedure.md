@@ -87,6 +87,10 @@ Emails with data should come into the npmap@nps.gov inbox. If data contributors 
 
 <a name="working-with-josm"></a><h2 id="working-with-josm">Work with the data in JOSM</h2>
 
+Useful resources re: filters:
+- https://josm.openstreetmap.de/wiki/Help/Dialog/Filter
+- https://www.mapbox.com/blog/2012-08-15-using-filters-josm/
+
 <a name="determine-conflation"></a><h3 id="determine-conflation">Determine to what extent you'll need to conflate new and existing data</h3>
 
 1. In JOSM, open the shapefile created above (File -> Open / Cmd+O on a Mac)
