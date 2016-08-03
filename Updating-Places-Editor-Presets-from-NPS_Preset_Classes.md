@@ -1,14 +1,32 @@
 
 Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google.com/spreadsheets/d/1XFqkmIYMEp73q9flgNto9QJim6N5hbacgkUAgdf0rhE/edit#gid=0) spreadsheet. Changes should be reflected in Editor immediately after pushing to Github.
 
-**Step-by-step:**
+### First, on Github
 
 - `~/dev/places-data (gh-pages) ▶ git pull`
-- `~/dev/places-data (gh-pages) ▶ rm -r ./data/presets`
+- `~/dev/places-data (gh-pages) ▶ rm -r ./data/presets/`
 - Download presets as `.csv` from spreadsheet, rename `original.csv` and replace file in `tools` directory
 - `~/dev/places-data (gh-pages) ▶ ./updatePresets.sh ./tools/original.csv`
 - `~/dev/places-data (gh-pages) ▶ node ./tools/compileRenderSql.js`
 - `~/dev/places-data (gh-pages) ▶ git add ./data/presets/`
 - `~/dev/places-data (gh-pages) ▶ git add ./tools/presets.sql`
-- `~/dev/places-data (gh-pages) ▶ git commit -m 'added new presets'`
+- `~/dev/places-data (gh-pages) ▶ git commit -m 'update presets'`
 - `~/dev/places-data (gh-pages) ▶ git push`
+
+### Next, on the server
+
+**Replace `nps_presets` table with updated presets**
+
+- Wipe the `nps_presets` table in `places_pgs` database on Places server `10.147.153.193`:
+ - In Terminal, tunnel into 193
+ - In pgAdmin, open server 193 and database `places_pgs` and run in SQL Editor: `TRUNCATE nps_presets`
+- Run the `presets.sql` file in the `nps_presets` table, which will insert presets in new form:
+ - In pgAdmin, from SQL Editor: open `presets.sql` file and run
+
+**Update existing data with updated preset schema**
+
+- Run [`update_tags.sql`](https://github.com/nationalparkservice/places-api/blob/master/scripts/cleanup/update_tags.sql) on the `places_pgs` database on the server, through psql
+ - In Terminal, navigate to `~/dev/places-api/scripts/cleanup`
+ - Tunnel into 193 and `sudo -u postgres psql \places_pgs` to enter psql in `places_pgs` database as user `postgres`
+ - Run cleanup script: `\i update_tags.sql` (? this step needs to be tested ?)
+ - Can also run this locally, in pgAdmin, but computer will have to maintain connection to 193 while the script takes ~1 hour to complete
