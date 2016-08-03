@@ -30,3 +30,10 @@ Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google
  - Tunnel into 193 and `sudo -u postgres psql \places_pgs` to enter psql in `places_pgs` database as user `postgres`
  - Run cleanup script: `\i update_tags.sql` (? this step needs to be tested ?)
  - Can also run this locally, in pgAdmin, but computer will have to maintain connection to 193 while the script takes ~1 hour to complete
+
+### Optional fields
+
+- The standard list from iD: https://github.com/nationalparkservice/places-editor/tree/master/data/presets/fields.
+- Added custom for NPS: https://github.com/nationalparkservice/places-editor/tree/master/data/presets/fields/nps
+- Adding new fields requires re-compiling iD, which is a bit of a complex process
+- Any existing standard or custom NPS field can be activated for a given preset through the `JSON_Fields` field in the preset spreadsheet
