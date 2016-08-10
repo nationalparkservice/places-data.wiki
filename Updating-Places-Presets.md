@@ -9,7 +9,9 @@ Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google
 - `~/dev/places-data (gh-pages) ▶ ./updatePresets.sh ./tools/original.csv`
 - `~/dev/places-data (gh-pages) ▶ node ./tools/compileRenderSql.js`
 - `~/dev/places-data (gh-pages) ▶ git add ./data/presets/`
+- `~/dev/places-data (gh-pages) ▶ git add ./tools/original.csv`
 - `~/dev/places-data (gh-pages) ▶ git add ./tools/presets.sql`
+- `~/dev/places-data (gh-pages) ▶ git add npmapPresets.js`
 - `~/dev/places-data (gh-pages) ▶ git commit -m 'update presets'`
 - `~/dev/places-data (gh-pages) ▶ git push`
 
