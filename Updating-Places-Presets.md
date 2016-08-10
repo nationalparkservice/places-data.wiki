@@ -30,7 +30,7 @@ Updating Places Editor presets from the [NPS_Preset_Classes](https://docs.google
 - Run [`update_tags.sql`](https://github.com/nationalparkservice/places-api/blob/master/scripts/cleanup/update_tags.sql) on the `places_pgs` database on the server, through psql
  - In Terminal, navigate to `~/dev/places-api/scripts/cleanup`
  - Tunnel into 193 and `sudo -u postgres psql \places_pgs` to enter psql in `places_pgs` database as user `postgres`
- - Run cleanup script: `\i update_tags.sql` (? this step needs to be tested ?)
+ - Run cleanup script: *ping Jim about how to run this SQL file in a psql terminal*
  - Can also run this locally, in pgAdmin, but computer will have to maintain connection to 193 while the script takes ~1 hour to complete
 
 ### Optional fields
